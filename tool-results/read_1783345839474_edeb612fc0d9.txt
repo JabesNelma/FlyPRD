@@ -1,0 +1,737 @@
+     1→{
+     2→  "common": {
+     3→    "appName": "PRD AI",
+     4→    "tagline": "Generator PRD bertenaga AI",
+     5→    "loading": "Memuat…",
+     6→    "saving": "Menyimpan…",
+     7→    "save": "Simpan",
+     8→    "cancel": "Batal",
+     9→    "delete": "Hapus",
+    10→    "rename": "Ganti nama",
+    11→    "duplicate": "Duplikat",
+    12→    "search": "Cari",
+    13→    "filter": "Filter",
+    14→    "sort": "Urutkan",
+    15→    "close": "Tutup",
+    16→    "back": "Kembali",
+    17→    "next": "Berikutnya",
+    18→    "previous": "Sebelumnya",
+    19→    "submit": "Kirim",
+    20→    "confirm": "Konfirmasi",
+    21→    "retry": "Coba lagi",
+    22→    "refresh": "Muat ulang",
+    23→    "clear": "Bersihkan",
+    24→    "copy": "Salin",
+    25→    "copied": "Disalin",
+    26→    "export": "Ekspor",
+    27→    "share": "Bagikan",
+    28→    "edit": "Edit",
+    29→    "view": "Lihat",
+    30→    "open": "Buka",
+    31→    "actions": "Aksi",
+    32→    "more": "Lainnya",
+    33→    "yes": "Ya",
+    34→    "no": "Tidak",
+    35→    "all": "Semua",
+    36→    "saveChanges": "Simpan perubahan",
+    37→    "saved": "Tersimpan",
+    38→    "error": "Terjadi kesalahan",
+    39→    "success": "Berhasil",
+    40→    "comingSoon": "Segera hadir",
+    41→    "beta": "Beta",
+    42→    "new": "Baru",
+    43→    "pro": "Pro",
+    44→    "searchPlaceholder": "Cari…",
+    45→    "minutesShort": "mnt",
+    46→    "wordsShort": "kata",
+    47→    "optional": "Opsional",
+    48→    "required": "Wajib",
+    49→    "selected": "Dipilih",
+    50→    "noResults": "Tidak ada hasil",
+    51→    "menu": "Menu"
+    52→  },
+    53→  "theme": {
+    54→    "toggle": "Ganti tema",
+    55→    "light": "Terang",
+    56→    "dark": "Gelap",
+    57→    "system": "Sistem"
+    58→  },
+    59→  "language": {
+    60→    "label": "Bahasa",
+    61→    "select": "Pilih bahasa",
+    62→    "name": {
+    63→      "id": "Bahasa Indonesia",
+    64→      "en": "English",
+    65→      "pt": "Português",
+    66→      "tet": "Tetun"
+    67→    }
+    68→  },
+    69→  "nav": {
+    70→    "newPrd": "PRD Baru",
+    71→    "history": "Riwayat",
+    72→    "templates": "Templat",
+    73→    "settings": "Pengaturan",
+    74→    "profile": "Profil",
+    75→    "dashboard": "Dasbor",
+    76→    "chat": "Obrolan",
+    77→    "logout": "Keluar",
+    78→    "backToHome": "Kembali ke beranda",
+    79→    "comingSoon": "Segera hadir",
+    80→    "search": "Cari proyek, PRD…",
+    81→    "notifications": "Notifikasi",
+    82→    "theme": "Tema",
+    83→    "language": "Bahasa",
+    84→    "upgradePlan": "Upgrade paket",
+    85→    "account": "Akun",
+    86→    "mainNav": "Navigasi utama",
+    87→    "userMenu": "Menu pengguna"
+    88→  },
+    89→  "landing": {
+    90→    "nav": {
+    91→      "features": "Fitur",
+    92→      "howItWorks": "Cara kerja",
+    93→      "benefits": "Manfaat",
+    94→      "pricing": "Harga",
+    95→      "faq": "FAQ",
+    96→      "testimonials": "Testimoni",
+    97→      "signIn": "Masuk",
+    98→      "getStarted": "Mulai gratis"
+    99→    },
+   100→    "hero": {
+   101→      "badge": "Didukung oleh AI",
+   102→      "title": "Ubah ide menjadi",
+   103→      "titleHighlight": "PRD profesional",
+   104→      "subtitle": "PRD AI adalah asisten Product Manager bertenaga AI. Ceritakan ide Anda, jawab beberapa pertanyaan, dan dapatkan Product Requirement Document siap pakai dalam hitungan menit.",
+   105→      "ctaPrimary": "Mulai buat PRD",
+   106→      "ctaSecondary": "Lihat cara kerja",
+   107→      "note": "Tanpa kartu kredit • Gratis untuk memulai",
+   108→      "stat1Value": "10×",
+   109→      "stat1Label": "lebih cepat",
+   110→      "stat2Value": "4.9/5",
+   111→      "stat2Label": "kepuasan pengguna",
+   112→      "stat3Value": "12rb+",
+   113→      "stat3Label": "PRD dibuat"
+   114→    },
+   115→    "logos": {
+   116→      "label": "Dipercaya oleh tim produk di berbagai perusahaan"
+   117→    },
+   118→    "features": {
+   119→      "sectionLabel": "Fitur",
+   120→      "sectionTitle": "Semua yang Anda butuhkan untuk membuat PRD hebat",
+   121→      "sectionSubtitle": "Dirancang khusus untuk Product Manager, founder, dan tim produk yang ingin merancang kebutuhan produk dengan cepat dan terstruktur.",
+   122→      "items": {
+   123→        "interview": {
+   124→          "title": "Wawancara AI",
+   125→          "description": "AI bertindak seperti PM senior yang mewawancarai Anda langkah demi langkah untuk menggali kebutuhan produk."
+   126→        },
+   127→        "generate": {
+   128→          "title": "Generasi PRD",
+   129→          "description": "Hasilkan dokumen PRD lengkap dengan struktur industri hanya dari percakapan Anda."
+   130→        },
+   131→        "structured": {
+   132→          "title": "Struktur standar",
+   133→          "description": "Setiap PRD mengikuti template profesional: tujuan, pengguna, fitur, hingga metrik sukses."
+   134→        },
+   135→        "fast": {
+   136→          "title": "Cepat & efisien",
+   137→          "description": "Dari ide kosong menjadi dokumen siap presentasi dalam beberapa menit, bukan berhari-hari."
+   138→        },
+   139→        "export": {
+   140→          "title": "Ekspor & bagikan",
+   141→          "description": "Salin, ekspor, dan bagikan PRD ke tim Anda dengan tampilan markdown yang rapi."
+   142→        },
+   143→        "multilingual": {
+   144→          "title": "Multi-bahasa",
+   145→          "description": "Antarmuka tersedia dalam Bahasa Indonesia, English, Português, dan Tetun."
+   146→        }
+   147→      }
+   148→    },
+   149→    "howItWorks": {
+   150→      "sectionLabel": "Cara kerja",
+   151→      "sectionTitle": "Dari ide ke PRD dalam 4 langkah",
+   152→      "sectionSubtitle": "Proses sederhana yang meniru cara PM senior merancang kebutuhan produk.",
+   153→      "steps": {
+   154→        "start": {
+   155→          "step": "Langkah 1",
+   156→          "title": "Mulai percakapan",
+   157→          "description": "Buka PRD AI dan mulai chat. Jelaskan ide produk Anda secara bebas."
+   158→        },
+   159→        "answer": {
+   160→          "step": "Langkah 2",
+   161→          "title": "Jawab pertanyaan",
+   162→          "description": "AI mengajukan pertanyaan terstruktur tentang tujuan, pengguna, dan fitur utama."
+   163→        },
+   164→        "generate": {
+   165→          "step": "Langkah 3",
+   166→          "title": "AI menyusun PRD",
+   167→          "description": "AI merangkai jawaban Anda menjadi dokumen PRD yang rapi dan terstruktur."
+   168→        },
+   169→        "review": {
+   170→          "step": "Langkah 4",
+   171→          "title": "Tinjau & bagikan",
+   172→          "description": "Baca PRD di penampil split-view, lalu salin atau ekspor untuk tim Anda."
+   173→        }
+   174→      }
+   175→    },
+   176→    "benefits": {
+   177→      "sectionLabel": "Manfaat",
+   178→      "sectionTitle": "Mengapa tim memilih PRD AI",
+   179→      "sectionSubtitle": "Hemat waktu, tingkatkan kualitas, dan sejajarkan seluruh tim di sekitar kebutuhan yang jelas.",
+   180→      "items": {
+   181→        "saveTime": {
+   182→          "title": "Hemat waktu",
+   183→          "description": "Tidak perlu berhari-hari menyusun PRD dari nol. Selesaikan dalam satu sesi percakapan."
+   184→        },
+   185→        "quality": {
+   186→          "title": "Kualitas konsisten",
+   187→          "description": "Setiap PRD mengikuti standar profesional sehingga kualitas tetap konsisten."
+   188→        },
+   189→        "alignment": {
+   190→          "title": "Penyelarasan tim",
+   191→          "description": "Kebutuhan yang jelas membuat seluruh tim memahami tujuan produk dengan sama."
+   192→        },
+   193→        "clarity": {
+   194→          "title": "Kejelasan kebutuhan",
+   195→          "description": "Pertanyaan terstruktur memaksa Anda memikirkan aspek penting yang sering terlewat."
+   196→        },
+   197→        "decisions": {
+   198→          "title": "Keputusan lebih baik",
+   199→          "description": "Dokumentasi yang baik menjadi dasar keputusan produk yang lebih tepat."
+   200→        },
+   201→        "onboard": {
+   202→          "title": "Onboarding cepat",
+   203→          "description": "Anggota tim baru memahami konteks produk dengan cepat lewat PRD yang rapi."
+   204→        }
+   205→      }
+   206→    },
+   207→    "faq": {
+   208→      "sectionLabel": "FAQ",
+   209→      "sectionTitle": "Pertanyaan yang sering diajukan",
+   210→      "sectionSubtitle": "Semua yang perlu Anda ketahui tentang PRD AI.",
+   211→      "items": {
+   212→        "q1": {
+   213→          "question": "Apa itu PRD AI?",
+   214→          "answer": "PRD AI adalah asisten bertenaga AI yang membantu Anda membuat Product Requirement Document profesional melalui percakapan terstruktur."
+   215→        },
+   216→        "q2": {
+   217→          "question": "Bagaimana cara kerjanya?",
+   218→          "answer": "Anda mulai percakapan, AI mewawancarai Anda tentang ide produk, lalu menyusun jawaban menjadi dokumen PRD yang terstruktur."
+   219→        },
+   220→        "q3": {
+   221→          "question": "Apakah saya butuh pengalaman PM?",
+   222→          "answer": "Tidak. AI memandu Anda melalui pertanyaan-pertanyaan penting sehingga siapa pun dapat menghasilkan PRD berkualitas."
+   223→        },
+   224→        "q4": {
+   225→          "question": "Bahasa apa saja yang didukung?",
+   226→          "answer": "Saat ini antarmuka mendukung Bahasa Indonesia, English, Português, dan Tetun."
+   227→        },
+   228→        "q5": {
+   229→          "question": "Apakah data saya aman?",
+   230→          "answer": "Keamanan data adalah prioritas kami. Implementasi backend akan menangani penyimpanan dan privasi sesuai standar."
+   231→        },
+   232→        "q6": {
+   233→          "question": "Bisakah saya mengekspor PRD?",
+   234→          "answer": "Ya. Anda dapat menyalin PRD sebagai markdown atau mengekspornya untuk dibagikan ke tim."
+   235→        }
+   236→      }
+   237→    },
+   238→    "testimonials": {
+   239→      "sectionLabel": "Testimoni",
+   240→      "sectionTitle": "Dicintai oleh tim produk",
+   241→      "sectionSubtitle": "Kisah nyata akan tampil di sini setelah peluncuran.",
+   242→      "comingSoon": "Testimoni akan segera hadir."
+   243→    },
+   244→    "pricing": {
+   245→      "sectionLabel": "Harga",
+   246→      "sectionTitle": "Harga sederhana dan transparan",
+   247→      "sectionSubtitle": "Pilih paket yang sesuai dengan kebutuhan tim Anda.",
+   248→      "monthly": "Bulanan",
+   249→      "yearly": "Tahunan",
+   250→      "saveBadge": "Hemat 20%",
+   251→      "comingSoonBadge": "Segera hadir",
+   252→      "tiers": {
+   253→        "free": {
+   254→          "name": "Gratis",
+   255→          "price": "Rp0",
+   256→          "period": "/bulan",
+   257→          "description": "Untuk mulai menjelajahi PRD AI.",
+   258→          "cta": "Mulai gratis",
+   259→          "features": {
+   260→            "f1": "3 PRD per bulan",
+   261→            "f2": "Obrolan AI tanpa batas",
+   262→            "f3": "Ekspor markdown",
+   263→            "f4": "Dukungan komunitas"
+   264→          }
+   265→        },
+   266→        "pro": {
+   267→          "name": "Pro",
+   268→          "price": "Rp149rb",
+   269→          "period": "/bulan",
+   270→          "description": "Untuk PM dan founder individu.",
+   271→          "cta": "Pilih Pro",
+   272→          "features": {
+   273→            "f1": "PRD tanpa batas",
+   274→            "f2": "Riwayat & versi lengkap",
+   275→            "f3": "Ekspor lanjutan",
+   276→            "f4": "Dukungan prioritas"
+   277→          }
+   278→        },
+   279→        "team": {
+   280→          "name": "Tim",
+   281→          "price": "Rp399rb",
+   282→          "period": "/bulan",
+   283→          "description": "Untuk tim produk yang berkembang.",
+   284→          "cta": "Hubungi kami",
+   285→          "features": {
+   286→            "f1": "Semua fitur Pro",
+   287→            "f2": "Kolaborasi tim",
+   288→            "f3": "Templat kustom",
+   289→            "f4": "Manajer akun khusus"
+   290→          }
+   291→        }
+   292→      }
+   293→    },
+   294→    "cta": {
+   295→      "title": "Siap membuat PRD pertama Anda?",
+   296→      "subtitle": "Gabung ribuan PM yang menghemat waktu dengan PRD AI. Mulai gratis, tanpa kartu kredit.",
+   297→      "button": "Mulai sekarang",
+   298→      "secondary": "Pelajari lebih lanjut"
+   299→    },
+   300→    "footer": {
+   301→      "description": "Generator Product Requirement Document bertenaga AI untuk PM, founder, dan tim produk modern.",
+   302→      "product": "Produk",
+   303→      "resources": "Sumber daya",
+   304→      "company": "Perusahaan",
+   305→      "legal": "Legal",
+   306→      "productItems": {
+   307→        "features": "Fitur",
+   308→        "pricing": "Harga",
+   309→        "newPrd": "PRD Baru"
+   310→      },
+   311→      "resourcesItems": {
+   312→        "docs": "Dokumentasi",
+   313→        "blog": "Blog",
+   314→        "templates": "Templat"
+   315→      },
+   316→      "companyItems": {
+   317→        "about": "Tentang",
+   318→        "careers": "Karier",
+   319→        "contact": "Kontak"
+   320→      },
+   321→      "legalItems": {
+   322→        "privacy": "Kebijakan Privasi",
+   323→        "terms": "Syarat & Ketentuan"
+   324→      },
+   325→      "copyright": "© {year} PRD AI. Semua hak dilindungi.",
+   326→      "madeWith": "Dibuat dengan dedikasi untuk tim produk."
+   327→    },
+   328→    "mobileMenu": {
+   329→      "open": "Buka menu",
+   330→      "close": "Tutup menu"
+   331→    }
+   332→  },
+   333→  "auth": {
+   334→    "title": "Masuk ke PRD AI",
+   335→    "subtitle": "Mulai buat PRD profesional dalam hitungan menit.",
+   336→    "google": "Lanjutkan dengan Google",
+   337→    "facebook": "Lanjutkan dengan Facebook",
+   338→    "guest": "Lanjutkan sebagai tamu",
+   339→    "guestDisabled": "Tamu nonaktif",
+   340→    "orContinueWith": "atau lanjutkan dengan",
+   341→    "agreement": "Dengan melanjutkan, Anda menyetujui {terms} dan {privacy}.",
+   342→    "terms": "Syarat",
+   343→    "privacy": "Kebijakan Privasi",
+   344→    "backHome": "Kembali ke beranda",
+   345→    "guestTooltip": "Mode tamu akan tersedia segera.",
+   346→    "demoNote": "Demo — tidak ada autentikasi nyata yang dijalankan.",
+   347→    "welcome": "Selamat datang kembali",
+   348→    "logoAlt": "Logo PRD AI"
+   349→  },
+   350→  "dashboard": {
+   351→    "greetingMorning": "Selamat pagi",
+   352→    "greetingAfternoon": "Selamat siang",
+   353→    "greetingEvening": "Selamat malam",
+   354→    "welcomeBack": "Selamat datang kembali, {name}.",
+   355→    "subtitle": "Berikut ringkasan aktivitas PRD Anda hari ini.",
+   356→    "stats": {
+   357→      "totalPrd": "Total PRD",
+   358→      "thisMonth": "Bulan ini",
+   359→      "drafts": "Draf aktif",
+   360→      "words": "Total kata"
+   361→    },
+   362→    "quickActions": {
+   363→      "title": "Aksi cepat",
+   364→      "newPrd": "Mulai PRD baru",
+   365→      "newPrdDesc": "Wawancara AI untuk PRD baru",
+   366→      "browseHistory": "Jelajahi riwayat",
+   367→      "browseHistoryDesc": "Lihat PRD yang pernah dibuat",
+   368→      "openTemplates": "Buka templat",
+   369→      "openTemplatesDesc": "Mulai dari templat siap pakai",
+   370→      "openSettings": "Buka pengaturan",
+   371→      "openSettingsDesc": "Kelola preferensi akun"
+   372→    },
+   373→    "recentProjects": {
+   374→      "title": "Proyek terbaru",
+   375→      "viewAll": "Lihat semua",
+   376→      "empty": "Belum ada PRD",
+   377→      "emptyDesc": "Mulai percakapan pertama Anda untuk membuat PRD.",
+   378→      "cta": "Buat PRD pertama"
+   379→    },
+   380→    "card": {
+   381→      "open": "Buka",
+   382→      "continue": "Lanjutkan",
+   383→      "updated": "Diperbarui",
+   384→      "draft": "Draf",
+   385→      "ready": "Siap",
+   386→      "generating": "Menyusun"
+   387→    },
+   388→    "interviewProgress": {
+   389→      "label": "Progres wawancara",
+   390→      "step": "Langkah {current} dari {total}"
+   391→    },
+   392→    "gettingStarted": {
+   393→      "title": "Mulai dari sini",
+   394→      "subtitle": "Tiga langkah untuk membuat PRD pertama Anda."
+   395→    }
+   396→  },
+   397→  "chat": {
+   398→    "header": {
+   399→      "newChat": "Obrolan baru",
+   400→      "untitled": "PRD tanpa judul",
+   401→      "export": "Ekspor",
+   402→      "copy": "Salin",
+   403→      "regenerate": "Buat ulang",
+   404→      "back": "Kembali",
+   405→      "project": "Proyek"
+   406→    },
+   407→    "empty": {
+   408→      "title": "Mulai percakapan PRD Anda",
+   409→      "description": "Ceritakan ide produk Anda dan AI akan memandu Anda melalui wawancara terstruktur untuk menghasilkan PRD profesional.",
+   410→      "subtitle": "Pilih salah satu contoh di bawah atau mulai dari nol."
+   411→    },
+   412→    "suggested": {
+   413→      "title": "Coba mulai dengan",
+   414→      "items": {
+   415→        "idea": "Saya punya ide aplikasi…",
+   416→        "goal": "Bantu saya tentukan tujuan produk",
+   417→        "users": "Siapa target pengguna saya?",
+   418→        "features": "Fitur utama apa yang harus ada?",
+   419→        "problem": "Saya ingin menyelesaikan masalah…"
+   420→      }
+   421→    },
+   422→    "input": {
+   423→      "placeholder": "Tulis pesan Anda…",
+   424→      "send": "Kirim",
+   425→      "generating": "Menyusun…",
+   426→      "stop": "Berhenti",
+   427→      "attachDisabled": "Lampiran dinonaktifkan",
+   428→      "hint": "Tekan Enter untuk mengirim, Shift+Enter untuk baris baru"
+   429→    },
+   430→    "typing": {
+   431→      "label": "AI sedang mengetik"
+   432→    },
+   433→    "welcome": {
+   434→      "greeting": "Halo! Saya asisten PRD AI Anda.",
+   435→      "intro": "Saya akan membantu Anda menyusun Product Requirement Document profesional. Mari kita mulai dengan ide Anda — ceritakan produk apa yang ingin Anda bangun.",
+   436→      "startButton": "Mulai wawancara",
+   437→      "skipButton": "Lewati pengantar"
+   438→    },
+   439→    "questions": {
+   440→      "idea": {
+   441→        "question": "Ide produk apa yang ingin Anda bangun?",
+   442→        "placeholder": "mis. Aplikasi manajemen tugas untuk tim remote",
+   443→        "hint": "Jelaskan secukupnya, tidak perlu sempurna."
+   444→      },
+   445→      "goal": {
+   446→        "question": "Apa tujuan bisnis utama dari produk ini?",
+   447→        "placeholder": "mis. Meningkatkan produktivitas tim sebesar 30%",
+   448→        "hint": "Pikirkan metrik keberhasilan yang penting."
+   449→      },
+   450→      "users": {
+   451→        "question": "Siapa target pengguna utama produk ini?",
+   452→        "placeholder": "mis. Tim produk di perusahaan skala menengah",
+   453→        "hint": "Sertakan peran dan karakteristik utama."
+   454→      },
+   455→      "features": {
+   456→        "question": "Apa fitur utama yang harus ada di MVP?",
+   457→        "placeholder": "mis. Manajemen tugas, kolaborasi real-time, notifikasi",
+   458→        "hint": "Fokus pada 3–5 fitur inti."
+   459→      },
+   460→      "problems": {
+   461→        "question": "Masalah utama apa yang sedang dipecahkan?",
+   462→        "placeholder": "mis. Koordinasi tim tersebar sulit dan lambat",
+   463→        "hint": "Jelaskan pain point yang paling nyata."
+   464→      },
+   465→      "additional": {
+   466→        "question": "Ada hal lain yang ingin Anda tambahkan?",
+   467→        "placeholder": "Catatan tambahan, kendala, atau preferensi…",
+   468→        "hint": "Opsional — Anda bisa melanjutkan tanpa mengisi."
+   469→      }
+   470→    },
+   471→    "ready": {
+   472→      "title": "Saya punya gambaran cukup untuk menyusun PRD.",
+   473→      "description": "Klik tombol di bawah dan saya akan menyusun Product Requirement Document profesional dari jawaban Anda.",
+   474→      "button": "Susun PRD sekarang"
+   475→    },
+   476→    "generating": {
+   477→      "title": "Menyusun PRD Anda…",
+   478→      "description": "AI sedang merangkai jawaban Anda menjadi dokumen terstruktur.",
+   479→      "steps": {
+   480→        "analyzing": "Menganalisis jawaban",
+   481→        "structuring": "Menyusun struktur",
+   482→        "writing": "Menulis dokumen",
+   483→        "reviewing": "Meninjau hasil"
+   484→      }
+   485→    },
+   486→    "finished": {
+   487→      "title": "PRD Anda siap!",
+   488→      "description": "Dokumen tersedia di panel kanan. Anda dapat meninjau, menyalin, atau mengekspornya.",
+   489→      "viewPrd": "Lihat PRD",
+   490→      "startNew": "Mulai PRD baru"
+   491→    },
+   492→    "questionCard": {
+   493→      "skip": "Lewati",
+   494→      "answer": "Jawab",
+   495→      "optional": "opsional"
+   496→    },
+   497→    "message": {
+   498→      "you": "Anda",
+   499→      "ai": "PRD AI"
+   500→    },
+   501→    "error": {
+   502→      "title": "Gagal menghubungi AI",
+   503→      "description": "Terjadi kesalahan saat memproses pesan Anda. Silakan coba lagi.",
+   504→      "retry": "Coba lagi"
+   505→    },
+   506→    "flow": {
+   507→      "title": "Progres wawancara",
+   508→      "welcome": "Selamat datang",
+   509→      "idea": "Ide proyek",
+   510→      "goal": "Tujuan bisnis",
+   511→      "users": "Pengguna target",
+   512→      "features": "Fitur utama",
+   513→      "problems": "Masalah",
+   514→      "additional": "Pertanyaan tambahan",
+   515→      "ready": "Siap susun",
+   516→      "generating": "Menyusun PRD",
+   517→      "finished": "Selesai",
+   518→      "step": "Langkah {current}/{total}"
+   519→    },
+   520→    "skeleton": "Memuat percakapan…"
+   521→  },
+   522→  "prd": {
+   523→    "title": "Product Requirement Document",
+   524→    "version": "Versi",
+   525→    "readingTime": "Waktu baca",
+   526→    "wordCount": "Jumlah kata",
+   527→    "words": "kata",
+   528→    "min": "mnt",
+   529→    "toolbar": {
+   530→      "copy": "Salin",
+   531→      "copied": "Disalin!",
+   532→      "export": "Ekspor",
+   533→      "exportDisabled": "Ekspor segera hadir",
+   534→      "share": "Bagikan",
+   535→      "regenerate": "Buat ulang",
+   536→      "maximize": "Perluas",
+   537→      "minimize": "Perkecil"
+   538→    },
+   539→    "empty": {
+   540→      "title": "PRD akan muncul di sini",
+   541→      "description": "Selesaikan wawancara dengan AI dan dokumen PRD akan ditampilkan pada panel ini.",
+   542→      "hint": "Mulai dari percakapan di sebelah kiri."
+   543→    },
+   544→    "generating": {
+   545→      "title": "Menyusun PRD Anda…",
+   546→      "description": "Mohon tunggu, AI sedang menulis dokumen."
+   547→    },
+   548→    "ready": {
+   549→      "badge": "Siap"
+   550→    },
+   551→    "draftBadge": "Draf",
+   552→    "defaultTitle": "PRD Tanpa Judul"
+   553→  },
+   554→  "history": {
+   555→    "title": "Riwayat PRD",
+   556→    "subtitle": "Semua PRD yang pernah Anda buat dan susun.",
+   557→    "search": {
+   558→      "placeholder": "Cari berdasarkan judul atau konten…"
+   559→    },
+   560→    "filter": {
+   561→      "label": "Status",
+   562→      "all": "Semua",
+   563→      "draft": "Draf",
+   564→      "ready": "Siap",
+   565→      "generating": "Menyusun"
+   566→    },
+   567→    "sort": {
+   568→      "label": "Urutkan",
+   569→      "recent": "Terbaru",
+   570→      "oldest": "Terlama",
+   571→      "nameAz": "Nama (A–Z)",
+   572→      "nameZa": "Nama (Z–A)"
+   573→    },
+   574→    "card": {
+   575→      "open": "Buka",
+   576→      "rename": "Ganti nama",
+   577→      "duplicate": "Duplikat",
+   578→      "delete": "Hapus",
+   579→      "continue": "Lanjutkan",
+   580→      "updated": "Diperbarui",
+   581→      "created": "Dibuat",
+   582→      "draft": "Draf",
+   583→      "ready": "Siap",
+   584→      "generating": "Menyusun",
+   585→      "words": "{count} kata"
+   586→    },
+   587→    "rename": {
+   588→      "title": "Ganti nama proyek",
+   589→      "label": "Nama proyek",
+   590→      "placeholder": "Masukkan nama baru",
+   591→      "save": "Simpan",
+   592→      "cancel": "Batal"
+   593→    },
+   594→    "delete": {
+   595→      "title": "Hapus proyek?",
+   596→      "description": "Tindakan ini tidak dapat dibatalkan. PRD ini akan dihapus permanen.",
+   597→      "confirm": "Hapus permanen",
+   598→      "cancel": "Batal"
+   599→    },
+   600→    "empty": {
+   601→      "title": "Belum ada PRD",
+   602→      "description": "PRD yang Anda buat akan tersimpan di sini. Mulai percakapan pertama untuk membuat PRD.",
+   603→      "cta": "Buat PRD pertama"
+   604→    },
+   605→    "pagination": {
+   606→      "prev": "Sebelumnya",
+   607→      "next": "Berikutnya",
+   608→      "page": "Halaman {page} dari {total}",
+   609→      "showing": "Menampilkan {from}–{to} dari {total} proyek"
+   610→    },
+   611→    "loading": "Memuat riwayat…",
+   612→    "duplicated": "Proyek diduplikasi",
+   613→    "renamed": "Nama proyek diperbarui",
+   614→    "deleted": "Proyek dihapus"
+   615→  },
+   616→  "settings": {
+   617→    "title": "Pengaturan",
+   618→    "subtitle": "Kelola preferensi akun dan aplikasi Anda.",
+   619→    "tabs": {
+   620→      "profile": "Profil",
+   621→      "appearance": "Tampilan",
+   622→      "language": "Bahasa",
+   623→      "aiModel": "Model AI",
+   624→      "notifications": "Notifikasi",
+   625→      "billing": "Tagihan",
+   626→      "dangerZone": "Zona bahaya",
+   627→      "about": "Tentang"
+   628→    },
+   629→    "profile": {
+   630→      "title": "Profil",
+   631→      "description": "Perbarui informasi profil Anda yang akan tampil di seluruh aplikasi.",
+   632→      "name": "Nama tampilan",
+   633→      "namePlaceholder": "Nama Anda",
+   634→      "email": "Email",
+   635→      "emailPlaceholder": "anda@contoh.com",
+   636→      "avatar": "Avatar",
+   637→      "changeAvatar": "Ganti avatar",
+   638→      "removeAvatar": "Hapus avatar",
+   639→      "save": "Simpan perubahan",
+   640→      "saved": "Profil tersimpan"
+   641→    },
+   642→    "appearance": {
+   643→      "title": "Tampilan",
+   644→      "description": "Sesuaikan tampilan aplikasi sesuai preferensi Anda.",
+   645→      "theme": "Tema",
+   646→      "themeDescription": "Pilih mode terang, gelap, atau mengikuti sistem.",
+   647→      "themeLight": "Terang",
+   648→      "themeDark": "Gelap",
+   649→      "themeSystem": "Sistem",
+   650→      "accent": "Aksen",
+   651→      "accentDescription": "Warna aksen digunakan untuk tombol dan sorotan.",
+   652→      "density": "Kepadatan",
+   653→      "densityDescription": "Atur kerapatan tampilan antarmuka.",
+   654→      "densityComfortable": "Nyaman",
+   655→      "densityCompact": "Padat"
+   656→    },
+   657→    "language": {
+   658→      "title": "Bahasa",
+   659→      "description": "Pilih bahasa antarmuka yang ingin Anda gunakan.",
+   660→      "select": "Bahasa antarmuka",
+   661→      "note": "Perubahan langsung diterapkan ke seluruh aplikasi."
+   662→    },
+   663→    "aiModel": {
+   664→      "title": "Model AI",
+   665→      "description": "Pengaturan model AI akan tersedia setelah backend terhubung.",
+   666→      "model": "Model",
+   667→      "selectModel": "Pilih model",
+   668→      "temperature": "Temperatur kreativitas",
+   669→      "comingSoon": "Segera hadir",
+   670→      "note": "Konfigurasi model AI memerlukan koneksi backend."
+   671→    },
+   672→    "notifications": {
+   673→      "title": "Notifikasi",
+   674→      "description": "Atur bagaimana Anda ingin diberi tahu.",
+   675→      "email": "Notifikasi email",
+   676→      "emailDescription": "Terima pembaruan melalui email.",
+   677→      "push": "Notifikasi push",
+   678→      "pushDescription": "Terima notifikasi langsung di perangkat.",
+   679→      "productUpdates": "Pembaruan produk",
+   680→      "productUpdatesDescription": "Berita fitur dan rilis baru.",
+   681→      "weeklyDigest": "Ringkasan mingguan",
+   682→      "weeklyDigestDescription": "Ringkasan aktivitas PRD setiap minggu.",
+   683→      "securityAlerts": "Peringatan keamanan",
+   684→      "securityAlertsDescription": "Pemberitahuan aktivitas mencurigakan.",
+   685→      "save": "Simpan preferensi"
+   686→    },
+   687→    "billing": {
+   688→      "title": "Tagihan",
+   689→      "description": "Kelola paket dan metode pembayaran Anda.",
+   690→      "currentPlan": "Paket saat ini",
+   691→      "planFree": "Gratis",
+   692→      "planPro": "Pro",
+   693→      "planTeam": "Tim",
+   694→      "upgrade": "Upgrade",
+   695→      "manage": "Kelola tagihan",
+   696→      "comingSoon": "Sistem tagihan segera hadir",
+   697→      "note": "Integrasi pembayaran akan tersedia setelah peluncuran."
+   698→    },
+   699→    "dangerZone": {
+   700→      "title": "Zona bahaya",
+   701→      "description": "Tindakan berikut bersifat permanen dan tidak dapat dibatalkan.",
+   702→      "deleteAccount": "Hapus akun",
+   703→      "deleteAccountDesc": "Menghapus akun akan menghapus semua PRD dan data Anda secara permanen.",
+   704→      "confirm": "Hapus akun saya",
+   705→      "cancel": "Batal",
+   706→      "confirmTitle": "Apakah Anda yakin?",
+   707→      "confirmDescription": "Tindakan ini tidak dapat dibatalkan. Semua data Anda akan hilang."
+   708→    },
+   709→    "about": {
+   710→      "title": "Tentang",
+   711→      "description": "Informasi tentang aplikasi PRD AI.",
+   712→      "version": "Versi",
+   713→      "build": "Build",
+   714→      "license": "Lisensi",
+   715→      "terms": "Syarat",
+   716→      "privacy": "Kebijakan Privasi",
+   717→      "docs": "Dokumentasi",
+   718→      "madeWith": "Dibuat untuk tim produk modern."
+   719→    },
+   720→    "saved": "Perubahan tersimpan"
+   721→  },
+   722→  "notifications": {
+   723→    "title": "Notifikasi",
+   724→    "empty": "Tidak ada notifikasi baru",
+   725→    "markAllRead": "Tandai semua dibaca",
+   726→    "viewAll": "Lihat semua",
+   727→    "items": {
+   728→      "welcome": "Selamat datang di PRD AI!",
+   729→      "welcomeDesc": "Mulai buat PRD pertama Anda hari ini.",
+   730→      "feature": "Fitur baru: Wawancara AI",
+   731→      "featureDesc": "Coba mode wawancara terstruktur kami.",
+   732→      "tip": "Tips: gunakan kata kunci",
+   733→      "tipDesc": "Jelaskan ide dengan singkat namun jelas untuk hasil terbaik."
+   734→    }
+   735→  }
+   736→}
+   737→

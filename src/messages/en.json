@@ -1,0 +1,736 @@
+{
+  "common": {
+    "appName": "PRD AI",
+    "tagline": "AI-powered PRD generator",
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "retry": "Try again",
+    "refresh": "Refresh",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied",
+    "export": "Export",
+    "share": "Share",
+    "edit": "Edit",
+    "view": "View",
+    "open": "Open",
+    "actions": "Actions",
+    "more": "More",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "saveChanges": "Save changes",
+    "saved": "Saved",
+    "error": "Something went wrong",
+    "success": "Success",
+    "comingSoon": "Coming soon",
+    "beta": "Beta",
+    "new": "New",
+    "pro": "Pro",
+    "searchPlaceholder": "Search…",
+    "minutesShort": "min",
+    "wordsShort": "words",
+    "optional": "Optional",
+    "required": "Required",
+    "selected": "Selected",
+    "noResults": "No results",
+    "menu": "Menu"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "select": "Select language",
+    "name": {
+      "id": "Bahasa Indonesia",
+      "en": "English",
+      "pt": "Português",
+      "tet": "Tetun"
+    }
+  },
+  "nav": {
+    "newPrd": "New PRD",
+    "history": "History",
+    "templates": "Templates",
+    "settings": "Settings",
+    "profile": "Profile",
+    "dashboard": "Dashboard",
+    "chat": "Chat",
+    "logout": "Log out",
+    "backToHome": "Back to home",
+    "comingSoon": "Coming soon",
+    "search": "Search projects, PRDs…",
+    "notifications": "Notifications",
+    "theme": "Theme",
+    "language": "Language",
+    "upgradePlan": "Upgrade plan",
+    "account": "Account",
+    "mainNav": "Main navigation",
+    "userMenu": "User menu"
+  },
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "howItWorks": "How it works",
+      "benefits": "Benefits",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "testimonials": "Testimonials",
+      "signIn": "Sign in",
+      "getStarted": "Get started free"
+    },
+    "hero": {
+      "badge": "Powered by AI",
+      "title": "Turn ideas into",
+      "titleHighlight": "professional PRDs",
+      "subtitle": "PRD AI is an AI-powered Product Manager assistant. Share your idea, answer a few questions, and get a ready-to-use Product Requirement Document in minutes.",
+      "ctaPrimary": "Start a PRD",
+      "ctaSecondary": "See how it works",
+      "note": "No credit card required • Free to start",
+      "stat1Value": "10×",
+      "stat1Label": "faster",
+      "stat2Value": "4.9/5",
+      "stat2Label": "user satisfaction",
+      "stat3Value": "12k+",
+      "stat3Label": "PRDs created"
+    },
+    "logos": {
+      "label": "Trusted by product teams at companies"
+    },
+    "features": {
+      "sectionLabel": "Features",
+      "sectionTitle": "Everything you need to craft great PRDs",
+      "sectionSubtitle": "Built for Product Managers, founders, and product teams who want to define requirements fast and structured.",
+      "items": {
+        "interview": {
+          "title": "AI Interview",
+          "description": "AI acts like a senior PM, interviewing you step by step to uncover product needs."
+        },
+        "generate": {
+          "title": "PRD Generation",
+          "description": "Generate a complete, industry-standard PRD document from your conversation."
+        },
+        "structured": {
+          "title": "Standard structure",
+          "description": "Every PRD follows a professional template: goals, users, features, and success metrics."
+        },
+        "fast": {
+          "title": "Fast & efficient",
+          "description": "From blank idea to presentation-ready doc in minutes, not days."
+        },
+        "export": {
+          "title": "Export & share",
+          "description": "Copy, export, and share your PRD with your team in clean markdown."
+        },
+        "multilingual": {
+          "title": "Multilingual",
+          "description": "Interface available in Bahasa Indonesia, English, Português, and Tetun."
+        }
+      }
+    },
+    "howItWorks": {
+      "sectionLabel": "How it works",
+      "sectionTitle": "From idea to PRD in 4 steps",
+      "sectionSubtitle": "A simple process that mirrors how senior PMs shape product requirements.",
+      "steps": {
+        "start": {
+          "step": "Step 1",
+          "title": "Start a conversation",
+          "description": "Open PRD AI and start chatting. Describe your product idea freely."
+        },
+        "answer": {
+          "step": "Step 2",
+          "title": "Answer questions",
+          "description": "AI asks structured questions about goals, users, and key features."
+        },
+        "generate": {
+          "step": "Step 3",
+          "title": "AI drafts the PRD",
+          "description": "AI weaves your answers into a clean, structured PRD document."
+        },
+        "review": {
+          "step": "Step 4",
+          "title": "Review & share",
+          "description": "Read the PRD in split-view, then copy or export it for your team."
+        }
+      }
+    },
+    "benefits": {
+      "sectionLabel": "Benefits",
+      "sectionTitle": "Why teams choose PRD AI",
+      "sectionSubtitle": "Save time, raise quality, and align your whole team around clear requirements.",
+      "items": {
+        "saveTime": {
+          "title": "Save time",
+          "description": "No more days spent writing PRDs from scratch. Finish in a single chat session."
+        },
+        "quality": {
+          "title": "Consistent quality",
+          "description": "Every PRD follows a professional standard so quality stays consistent."
+        },
+        "alignment": {
+          "title": "Team alignment",
+          "description": "Clear requirements help the whole team understand the product goal the same way."
+        },
+        "clarity": {
+          "title": "Requirement clarity",
+          "description": "Structured questions force you to think about important aspects often missed."
+        },
+        "decisions": {
+          "title": "Better decisions",
+          "description": "Good documentation becomes the foundation for sharper product decisions."
+        },
+        "onboard": {
+          "title": "Fast onboarding",
+          "description": "New team members grasp product context quickly through clean PRDs."
+        }
+      }
+    },
+    "faq": {
+      "sectionLabel": "FAQ",
+      "sectionTitle": "Frequently asked questions",
+      "sectionSubtitle": "Everything you need to know about PRD AI.",
+      "items": {
+        "q1": {
+          "question": "What is PRD AI?",
+          "answer": "PRD AI is an AI-powered assistant that helps you create professional Product Requirement Documents through structured conversation."
+        },
+        "q2": {
+          "question": "How does it work?",
+          "answer": "You start a conversation, AI interviews you about your product idea, then composes your answers into a structured PRD."
+        },
+        "q3": {
+          "question": "Do I need PM experience?",
+          "answer": "No. AI guides you through the key questions so anyone can produce a high-quality PRD."
+        },
+        "q4": {
+          "question": "Which languages are supported?",
+          "answer": "The interface currently supports Bahasa Indonesia, English, Português, and Tetun."
+        },
+        "q5": {
+          "question": "Is my data safe?",
+          "answer": "Data security is our priority. Backend implementation will handle storage and privacy to standard."
+        },
+        "q6": {
+          "question": "Can I export my PRD?",
+          "answer": "Yes. You can copy your PRD as markdown or export it to share with your team."
+        }
+      }
+    },
+    "testimonials": {
+      "sectionLabel": "Testimonials",
+      "sectionTitle": "Loved by product teams",
+      "sectionSubtitle": "Real stories will appear here after launch.",
+      "comingSoon": "Testimonials coming soon."
+    },
+    "pricing": {
+      "sectionLabel": "Pricing",
+      "sectionTitle": "Simple, transparent pricing",
+      "sectionSubtitle": "Choose the plan that fits your team's needs.",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "saveBadge": "Save 20%",
+      "comingSoonBadge": "Coming soon",
+      "tiers": {
+        "free": {
+          "name": "Free",
+          "price": "$0",
+          "period": "/mo",
+          "description": "To start exploring PRD AI.",
+          "cta": "Start free",
+          "features": {
+            "f1": "3 PRDs per month",
+            "f2": "Unlimited AI chat",
+            "f3": "Markdown export",
+            "f4": "Community support"
+          }
+        },
+        "pro": {
+          "name": "Pro",
+          "price": "$9",
+          "period": "/mo",
+          "description": "For individual PMs and founders.",
+          "cta": "Choose Pro",
+          "features": {
+            "f1": "Unlimited PRDs",
+            "f2": "Full history & versions",
+            "f3": "Advanced export",
+            "f4": "Priority support"
+          }
+        },
+        "team": {
+          "name": "Team",
+          "price": "$25",
+          "period": "/mo",
+          "description": "For growing product teams.",
+          "cta": "Contact us",
+          "features": {
+            "f1": "All Pro features",
+            "f2": "Team collaboration",
+            "f3": "Custom templates",
+            "f4": "Dedicated account manager"
+          }
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to create your first PRD?",
+      "subtitle": "Join thousands of PMs saving time with PRD AI. Start free, no credit card needed.",
+      "button": "Get started now",
+      "secondary": "Learn more"
+    },
+    "footer": {
+      "description": "AI-powered Product Requirement Document generator for PMs, founders, and modern product teams.",
+      "product": "Product",
+      "resources": "Resources",
+      "company": "Company",
+      "legal": "Legal",
+      "productItems": {
+        "features": "Features",
+        "pricing": "Pricing",
+        "newPrd": "New PRD"
+      },
+      "resourcesItems": {
+        "docs": "Documentation",
+        "blog": "Blog",
+        "templates": "Templates"
+      },
+      "companyItems": {
+        "about": "About",
+        "careers": "Careers",
+        "contact": "Contact"
+      },
+      "legalItems": {
+        "privacy": "Privacy Policy",
+        "terms": "Terms & Conditions"
+      },
+      "copyright": "© {year} PRD AI. All rights reserved.",
+      "madeWith": "Built with care for product teams."
+    },
+    "mobileMenu": {
+      "open": "Open menu",
+      "close": "Close menu"
+    }
+  },
+  "auth": {
+    "title": "Sign in to PRD AI",
+    "subtitle": "Start creating professional PRDs in minutes.",
+    "google": "Continue with Google",
+    "facebook": "Continue with Facebook",
+    "guest": "Continue as guest",
+    "guestDisabled": "Guest disabled",
+    "orContinueWith": "or continue with",
+    "agreement": "By continuing, you agree to our <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.",
+    "terms": "Terms",
+    "privacy": "Privacy Policy",
+    "backHome": "Back to home",
+    "guestTooltip": "Guest mode will be available soon.",
+    "demoNote": "Demo — no real authentication is performed.",
+    "welcome": "Welcome back",
+    "logoAlt": "PRD AI logo"
+  },
+  "dashboard": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "welcomeBack": "Welcome back, {name}.",
+    "subtitle": "Here's a summary of your PRD activity today.",
+    "stats": {
+      "totalPrd": "Total PRDs",
+      "thisMonth": "This month",
+      "drafts": "Active drafts",
+      "words": "Total words"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "newPrd": "Start a new PRD",
+      "newPrdDesc": "AI interview for a new PRD",
+      "browseHistory": "Browse history",
+      "browseHistoryDesc": "See PRDs you've created",
+      "openTemplates": "Open templates",
+      "openTemplatesDesc": "Start from a ready template",
+      "openSettings": "Open settings",
+      "openSettingsDesc": "Manage account preferences"
+    },
+    "recentProjects": {
+      "title": "Recent projects",
+      "viewAll": "View all",
+      "empty": "No PRDs yet",
+      "emptyDesc": "Start your first conversation to create a PRD.",
+      "cta": "Create your first PRD"
+    },
+    "card": {
+      "open": "Open",
+      "continue": "Continue",
+      "updated": "Updated",
+      "draft": "Draft",
+      "ready": "Ready",
+      "generating": "Generating"
+    },
+    "interviewProgress": {
+      "label": "Interview progress",
+      "step": "Step {current} of {total}"
+    },
+    "gettingStarted": {
+      "title": "Start here",
+      "subtitle": "Three steps to create your first PRD."
+    }
+  },
+  "chat": {
+    "header": {
+      "newChat": "New chat",
+      "untitled": "Untitled PRD",
+      "export": "Export",
+      "copy": "Copy",
+      "regenerate": "Regenerate",
+      "back": "Back",
+      "project": "Project"
+    },
+    "empty": {
+      "title": "Start your PRD conversation",
+      "description": "Tell us about your product idea and the AI will guide you through a structured interview to produce a professional PRD.",
+      "subtitle": "Pick one of the examples below or start from scratch."
+    },
+    "suggested": {
+      "title": "Try starting with",
+      "items": {
+        "idea": "I have an app idea…",
+        "goal": "Help me define product goals",
+        "users": "Who are my target users?",
+        "features": "What core features should I have?",
+        "problem": "I want to solve a problem…"
+      }
+    },
+    "input": {
+      "placeholder": "Type your message…",
+      "send": "Send",
+      "generating": "Generating…",
+      "stop": "Stop",
+      "attachDisabled": "Attachments disabled",
+      "hint": "Press Enter to send, Shift+Enter for a new line"
+    },
+    "typing": {
+      "label": "AI is typing"
+    },
+    "welcome": {
+      "greeting": "Hi! I'm your PRD AI assistant.",
+      "intro": "I'll help you craft a professional Product Requirement Document. Let's start with your idea — tell me about the product you want to build.",
+      "startButton": "Start the interview",
+      "skipButton": "Skip intro"
+    },
+    "questions": {
+      "idea": {
+        "question": "What product idea do you want to build?",
+        "placeholder": "e.g. A task management app for remote teams",
+        "hint": "Describe it roughly, it doesn't have to be perfect."
+      },
+      "goal": {
+        "question": "What's the main business goal of this product?",
+        "placeholder": "e.g. Increase team productivity by 30%",
+        "hint": "Think about the success metric that matters."
+      },
+      "users": {
+        "question": "Who are the primary target users?",
+        "placeholder": "e.g. Product teams at mid-size companies",
+        "hint": "Include key roles and characteristics."
+      },
+      "features": {
+        "question": "What are the core features for the MVP?",
+        "placeholder": "e.g. Task management, real-time collaboration, notifications",
+        "hint": "Focus on 3–5 core features."
+      },
+      "problems": {
+        "question": "What's the main problem you're solving?",
+        "placeholder": "e.g. Coordinating scattered teams is hard and slow",
+        "hint": "Describe the most tangible pain point."
+      },
+      "additional": {
+        "question": "Anything else you'd like to add?",
+        "placeholder": "Additional notes, constraints, or preferences…",
+        "hint": "Optional — you can continue without filling this."
+      }
+    },
+    "ready": {
+      "title": "I have enough to draft your PRD.",
+      "description": "Click the button below and I'll compose a professional Product Requirement Document from your answers.",
+      "button": "Generate the PRD now"
+    },
+    "generating": {
+      "title": "Generating your PRD…",
+      "description": "AI is weaving your answers into a structured document.",
+      "steps": {
+        "analyzing": "Analyzing answers",
+        "structuring": "Structuring the document",
+        "writing": "Writing the content",
+        "reviewing": "Reviewing the result"
+      }
+    },
+    "finished": {
+      "title": "Your PRD is ready!",
+      "description": "The document is available in the right panel. You can review, copy, or export it.",
+      "viewPrd": "View PRD",
+      "startNew": "Start a new PRD"
+    },
+    "questionCard": {
+      "skip": "Skip",
+      "answer": "Answer",
+      "optional": "optional"
+    },
+    "message": {
+      "you": "You",
+      "ai": "PRD AI"
+    },
+    "error": {
+      "title": "Failed to reach the AI",
+      "description": "Something went wrong while processing your message. Please try again.",
+      "retry": "Try again"
+    },
+    "flow": {
+      "title": "Interview progress",
+      "welcome": "Welcome",
+      "idea": "Project idea",
+      "goal": "Business goal",
+      "users": "Target users",
+      "features": "Core features",
+      "problems": "Problems",
+      "additional": "Additional questions",
+      "ready": "Ready to generate",
+      "generating": "Generating PRD",
+      "finished": "Finished",
+      "step": "Step {current}/{total}"
+    },
+    "skeleton": "Loading conversation…"
+  },
+  "prd": {
+    "title": "Product Requirement Document",
+    "version": "Version",
+    "readingTime": "Reading time",
+    "wordCount": "Word count",
+    "words": "words",
+    "min": "min",
+    "toolbar": {
+      "copy": "Copy",
+      "copied": "Copied!",
+      "export": "Export",
+      "exportDisabled": "Export coming soon",
+      "share": "Share",
+      "regenerate": "Regenerate",
+      "maximize": "Expand",
+      "minimize": "Collapse"
+    },
+    "empty": {
+      "title": "Your PRD will appear here",
+      "description": "Complete the interview with the AI and the PRD document will be shown in this panel.",
+      "hint": "Start from the conversation on the left."
+    },
+    "generating": {
+      "title": "Generating your PRD…",
+      "description": "Please wait, the AI is writing the document."
+    },
+    "ready": {
+      "badge": "Ready"
+    },
+    "draftBadge": "Draft",
+    "defaultTitle": "Untitled PRD"
+  },
+  "history": {
+    "title": "PRD History",
+    "subtitle": "All the PRDs you've created and drafted.",
+    "search": {
+      "placeholder": "Search by title or content…"
+    },
+    "filter": {
+      "label": "Status",
+      "all": "All",
+      "draft": "Draft",
+      "ready": "Ready",
+      "generating": "Generating"
+    },
+    "sort": {
+      "label": "Sort",
+      "recent": "Most recent",
+      "oldest": "Oldest",
+      "nameAz": "Name (A–Z)",
+      "nameZa": "Name (Z–A)"
+    },
+    "card": {
+      "open": "Open",
+      "rename": "Rename",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "continue": "Continue",
+      "updated": "Updated",
+      "created": "Created",
+      "draft": "Draft",
+      "ready": "Ready",
+      "generating": "Generating",
+      "words": "{count} words"
+    },
+    "rename": {
+      "title": "Rename project",
+      "label": "Project name",
+      "placeholder": "Enter a new name",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "delete": {
+      "title": "Delete project?",
+      "description": "This action cannot be undone. This PRD will be permanently deleted.",
+      "confirm": "Delete permanently",
+      "cancel": "Cancel"
+    },
+    "empty": {
+      "title": "No PRDs yet",
+      "description": "PRDs you create will be saved here. Start your first conversation to create a PRD.",
+      "cta": "Create your first PRD"
+    },
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next",
+      "page": "Page {page} of {total}",
+      "showing": "Showing {from}–{to} of {total} projects"
+    },
+    "loading": "Loading history…",
+    "duplicated": "Project duplicated",
+    "renamed": "Project renamed",
+    "deleted": "Project deleted"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account and app preferences.",
+    "tabs": {
+      "profile": "Profile",
+      "appearance": "Appearance",
+      "language": "Language",
+      "aiModel": "AI Model",
+      "notifications": "Notifications",
+      "billing": "Billing",
+      "dangerZone": "Danger Zone",
+      "about": "About"
+    },
+    "profile": {
+      "title": "Profile",
+      "description": "Update your profile information shown across the app.",
+      "name": "Display name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "avatar": "Avatar",
+      "changeAvatar": "Change avatar",
+      "removeAvatar": "Remove avatar",
+      "save": "Save changes",
+      "saved": "Profile saved"
+    },
+    "appearance": {
+      "title": "Appearance",
+      "description": "Customize how the app looks.",
+      "theme": "Theme",
+      "themeDescription": "Choose light, dark, or system mode.",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "accent": "Accent",
+      "accentDescription": "Accent color used for buttons and highlights.",
+      "density": "Density",
+      "densityDescription": "Adjust the interface density.",
+      "densityComfortable": "Comfortable",
+      "densityCompact": "Compact"
+    },
+    "language": {
+      "title": "Language",
+      "description": "Choose the interface language you want to use.",
+      "select": "Interface language",
+      "note": "Changes apply instantly across the app."
+    },
+    "aiModel": {
+      "title": "AI Model",
+      "description": "AI model settings will be available once the backend is connected.",
+      "model": "Model",
+      "selectModel": "Select a model",
+      "temperature": "Creativity temperature",
+      "comingSoon": "Coming soon",
+      "note": "AI model configuration requires a backend connection."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Choose how you want to be notified.",
+      "email": "Email notifications",
+      "emailDescription": "Receive updates via email.",
+      "push": "Push notifications",
+      "pushDescription": "Receive notifications directly on your device.",
+      "productUpdates": "Product updates",
+      "productUpdatesDescription": "News on features and releases.",
+      "weeklyDigest": "Weekly digest",
+      "weeklyDigestDescription": "A weekly summary of your PRD activity.",
+      "securityAlerts": "Security alerts",
+      "securityAlertsDescription": "Notices about suspicious activity.",
+      "save": "Save preferences"
+    },
+    "billing": {
+      "title": "Billing",
+      "description": "Manage your plan and payment methods.",
+      "currentPlan": "Current plan",
+      "planFree": "Free",
+      "planPro": "Pro",
+      "planTeam": "Team",
+      "upgrade": "Upgrade",
+      "manage": "Manage billing",
+      "comingSoon": "Billing system coming soon",
+      "note": "Payment integration will be available after launch."
+    },
+    "dangerZone": {
+      "title": "Danger Zone",
+      "description": "The following actions are permanent and cannot be undone.",
+      "deleteAccount": "Delete account",
+      "deleteAccountDesc": "Deleting your account permanently removes all your PRDs and data.",
+      "confirm": "Delete my account",
+      "cancel": "Cancel",
+      "confirmTitle": "Are you sure?",
+      "confirmDescription": "This action cannot be undone. All your data will be lost."
+    },
+    "about": {
+      "title": "About",
+      "description": "Information about the PRD AI app.",
+      "version": "Version",
+      "build": "Build",
+      "license": "License",
+      "terms": "Terms",
+      "privacy": "Privacy Policy",
+      "docs": "Documentation",
+      "madeWith": "Built for modern product teams."
+    },
+    "saved": "Changes saved"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No new notifications",
+    "markAllRead": "Mark all as read",
+    "viewAll": "View all",
+    "items": {
+      "welcome": "Welcome to PRD AI!",
+      "welcomeDesc": "Start your first PRD today.",
+      "feature": "New feature: AI Interview",
+      "featureDesc": "Try our structured interview mode.",
+      "tip": "Tip: use keywords",
+      "tipDesc": "Describe your idea briefly but clearly for the best results."
+    }
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "common": {
+    "appName": "PRD AI",
+    "tagline": "Gerador de PRD com IA",
+    "loading": "Carregando…",
+    "saving": "Salvando…",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "rename": "Renomear",
+    "duplicate": "Duplicar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "confirm": "Confirmar",
+    "retry": "Tentar novamente",
+    "refresh": "Atualizar",
+    "clear": "Limpar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "export": "Exportar",
+    "share": "Compartilhar",
+    "edit": "Editar",
+    "view": "Ver",
+    "open": "Abrir",
+    "actions": "Ações",
+    "more": "Mais",
+    "yes": "Sim",
+    "no": "Não",
+    "all": "Todos",
+    "saveChanges": "Salvar alterações",
+    "saved": "Salvo",
+    "error": "Algo deu errado",
+    "success": "Sucesso",
+    "comingSoon": "Em breve",
+    "beta": "Beta",
+    "new": "Novo",
+    "pro": "Pro",
+    "searchPlaceholder": "Buscar…",
+    "minutesShort": "min",
+    "wordsShort": "palavras",
+    "optional": "Opcional",
+    "required": "Obrigatório",
+    "selected": "Selecionado",
+    "noResults": "Sem resultados",
+    "menu": "Menu"
+  },
+  "theme": {
+    "toggle": "Alternar tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "label": "Idioma",
+    "select": "Selecionar idioma",
+    "name": {
+      "id": "Bahasa Indonesia",
+      "en": "English",
+      "pt": "Português",
+      "tet": "Tetun"
+    }
+  },
+  "nav": {
+    "newPrd": "Novo PRD",
+    "history": "Histórico",
+    "templates": "Modelos",
+    "settings": "Configurações",
+    "profile": "Perfil",
+    "dashboard": "Painel",
+    "chat": "Conversa",
+    "logout": "Sair",
+    "backToHome": "Voltar ao início",
+    "comingSoon": "Em breve",
+    "search": "Buscar projetos, PRDs…",
+    "notifications": "Notificações",
+    "theme": "Tema",
+    "language": "Idioma",
+    "upgradePlan": "Fazer upgrade",
+    "account": "Conta",
+    "mainNav": "Navegação principal",
+    "userMenu": "Menu do usuário"
+  },
+  "landing": {
+    "nav": {
+      "features": "Recursos",
+      "howItWorks": "Como funciona",
+      "benefits": "Benefícios",
+      "pricing": "Preços",
+      "faq": "FAQ",
+      "testimonials": "Depoimentos",
+      "signIn": "Entrar",
+      "getStarted": "Comece grátis"
+    },
+    "hero": {
+      "badge": "Com tecnologia de IA",
+      "title": "Transforme ideias em",
+      "titleHighlight": "PRDs profissionais",
+      "subtitle": "O PRD AI é um assistente de Product Manager com IA. Compartilhe sua ideia, responda a algumas perguntas e receba um Product Requirement Document pronto em minutos.",
+      "ctaPrimary": "Criar um PRD",
+      "ctaSecondary": "Ver como funciona",
+      "note": "Sem cartão de crédito • Grátis para começar",
+      "stat1Value": "10×",
+      "stat1Label": "mais rápido",
+      "stat2Value": "4.9/5",
+      "stat2Label": "satisfação dos usuários",
+      "stat3Value": "12k+",
+      "stat3Label": "PRDs criados"
+    },
+    "logos": {
+      "label": "Confiado por equipes de produto em diversas empresas"
+    },
+    "features": {
+      "sectionLabel": "Recursos",
+      "sectionTitle": "Tudo o que você precisa para criar ótimos PRDs",
+      "sectionSubtitle": "Feito para Product Managers, fundadores e equipes de produto que querem definir requisitos de forma rápida e estruturada.",
+      "items": {
+        "interview": {
+          "title": "Entrevista com IA",
+          "description": "A IA age como um PM sênior, entrevistando você passo a passo para descobrir as necessidades do produto."
+        },
+        "generate": {
+          "title": "Geração de PRD",
+          "description": "Gere um documento PRD completo e com padrão de mercado a partir da sua conversa."
+        },
+        "structured": {
+          "title": "Estrutura padrão",
+          "description": "Todo PRD segue um modelo profissional: objetivos, usuários, recursos e métricas de sucesso."
+        },
+        "fast": {
+          "title": "Rápido e eficiente",
+          "description": "De ideia em branco a documento pronto para apresentação em minutos, não dias."
+        },
+        "export": {
+          "title": "Exportar e compartilhar",
+          "description": "Copie, exporte e compartilhe seu PRD com a equipe em markdown limpo."
+        },
+        "multilingual": {
+          "title": "Multilíngue",
+          "description": "Interface disponível em Bahasa Indonesia, English, Português e Tetun."
+        }
+      }
+    },
+    "howItWorks": {
+      "sectionLabel": "Como funciona",
+      "sectionTitle": "Da ideia ao PRD em 4 passos",
+      "sectionSubtitle": "Um processo simples que espelha como PMs sênior moldam requisitos de produto.",
+      "steps": {
+        "start": {
+          "step": "Passo 1",
+          "title": "Inicie uma conversa",
+          "description": "Abra o PRD AI e comece a conversar. Descreva sua ideia de produto livremente."
+        },
+        "answer": {
+          "step": "Passo 2",
+          "title": "Responda às perguntas",
+          "description": "A IA faz perguntas estruturadas sobre objetivos, usuários e recursos principais."
+        },
+        "generate": {
+          "step": "Passo 3",
+          "title": "A IA redige o PRD",
+          "description": "A IA costura suas respostas em um documento PRD limpo e estruturado."
+        },
+        "review": {
+          "step": "Passo 4",
+          "title": "Revise e compartilhe",
+          "description": "Leia o PRD em visualização dividida e copie ou exporte para sua equipe."
+        }
+      }
+    },
+    "benefits": {
+      "sectionLabel": "Benefícios",
+      "sectionTitle": "Por que as equipes escolhem o PRD AI",
+      "sectionSubtitle": "Economize tempo, eleve a qualidade e alinhe toda a equipe em torno de requisitos claros.",
+      "items": {
+        "saveTime": {
+          "title": "Economize tempo",
+          "description": "Chega de dias escrevendo PRDs do zero. Termine em uma única sessão de conversa."
+        },
+        "quality": {
+          "title": "Qualidade consistente",
+          "description": "Todo PRD segue um padrão profissional, mantendo a qualidade consistente."
+        },
+        "alignment": {
+          "title": "Alinhamento da equipe",
+          "description": "Requisitos claros ajudam toda a equipe a entender o objetivo do produto da mesma forma."
+        },
+        "clarity": {
+          "title": "Clareza dos requisitos",
+          "description": "Perguntas estruturadas fazem você pensar em aspectos importantes muitas vezes esquecidos."
+        },
+        "decisions": {
+          "title": "Decisões melhores",
+          "description": "Boa documentação vira a base para decisões de produto mais precisas."
+        },
+        "onboard": {
+          "title": "Onboarding rápido",
+          "description": "Novos membros entendem o contexto do produto rapidamente com PRDs organizados."
+        }
+      }
+    },
+    "faq": {
+      "sectionLabel": "FAQ",
+      "sectionTitle": "Perguntas frequentes",
+      "sectionSubtitle": "Tudo o que você precisa saber sobre o PRD AI.",
+      "items": {
+        "q1": {
+          "question": "O que é o PRD AI?",
+          "answer": "O PRD AI é um assistente com IA que ajuda você a criar Product Requirement Documents profissionais por meio de conversa estruturada."
+        },
+        "q2": {
+          "question": "Como funciona?",
+          "answer": "Você inicia uma conversa, a IA entrevista você sobre sua ideia de produto e compõe as respostas em um PRD estruturado."
+        },
+        "q3": {
+          "question": "Preciso de experiência como PM?",
+          "answer": "Não. A IA orienta você pelas perguntas principais para que qualquer pessoa produza um PRD de qualidade."
+        },
+        "q4": {
+          "question": "Quais idiomas são suportados?",
+          "answer": "A interface atualmente suporta Bahasa Indonesia, English, Português e Tetun."
+        },
+        "q5": {
+          "question": "Meus dados estão seguros?",
+          "answer": "A segurança dos dados é nossa prioridade. A implementação do backend cuidará do armazenamento e da privacidade conforme o padrão."
+        },
+        "q6": {
+          "question": "Posso exportar meu PRD?",
+          "answer": "Sim. Você pode copiar seu PRD como markdown ou exportá-lo para compartilhar com a equipe."
+        }
+      }
+    },
+    "testimonials": {
+      "sectionLabel": "Depoimentos",
+      "sectionTitle": "Amado por equipes de produto",
+      "sectionSubtitle": "Histórias reais aparecerão aqui após o lançamento.",
+      "comingSoon": "Depoimentos em breve."
+    },
+    "pricing": {
+      "sectionLabel": "Preços",
+      "sectionTitle": "Preços simples e transparentes",
+      "sectionSubtitle": "Escolha o plano que se encaixa nas necessidades da sua equipe.",
+      "monthly": "Mensal",
+      "yearly": "Anual",
+      "saveBadge": "Economize 20%",
+      "comingSoonBadge": "Em breve",
+      "tiers": {
+        "free": {
+          "name": "Grátis",
+          "price": "R$0",
+          "period": "/mês",
+          "description": "Para começar a explorar o PRD AI.",
+          "cta": "Começar grátis",
+          "features": {
+            "f1": "3 PRDs por mês",
+            "f2": "Conversa com IA ilimitada",
+            "f3": "Exportação em markdown",
+            "f4": "Suporte da comunidade"
+          }
+        },
+        "pro": {
+          "name": "Pro",
+          "price": "R$39",
+          "period": "/mês",
+          "description": "Para PMs e fundadores individuais.",
+          "cta": "Escolher Pro",
+          "features": {
+            "f1": "PRDs ilimitados",
+            "f2": "Histórico e versões completos",
+            "f3": "Exportação avançada",
+            "f4": "Suporte prioritário"
+          }
+        },
+        "team": {
+          "name": "Equipe",
+          "price": "R$99",
+          "period": "/mês",
+          "description": "Para equipes de produto em crescimento.",
+          "cta": "Fale conosco",
+          "features": {
+            "f1": "Todos os recursos do Pro",
+            "f2": "Colaboração em equipe",
+            "f3": "Modelos personalizados",
+            "f4": "Gerente de conta dedicado"
+          }
+        }
+      }
+    },
+    "cta": {
+      "title": "Pronto para criar seu primeiro PRD?",
+      "subtitle": "Junte-se a milhares de PMs que economizam tempo com o PRD AI. Comece grátis, sem cartão de crédito.",
+      "button": "Começar agora",
+      "secondary": "Saiba mais"
+    },
+    "footer": {
+      "description": "Gerador de Product Requirement Document com IA para PMs, fundadores e equipes de produto modernas.",
+      "product": "Produto",
+      "resources": "Recursos",
+      "company": "Empresa",
+      "legal": "Legal",
+      "productItems": {
+        "features": "Recursos",
+        "pricing": "Preços",
+        "newPrd": "Novo PRD"
+      },
+      "resourcesItems": {
+        "docs": "Documentação",
+        "blog": "Blog",
+        "templates": "Modelos"
+      },
+      "companyItems": {
+        "about": "Sobre",
+        "careers": "Carreiras",
+        "contact": "Contato"
+      },
+      "legalItems": {
+        "privacy": "Política de Privacidade",
+        "terms": "Termos e Condições"
+      },
+      "copyright": "© {year} PRD AI. Todos os direitos reservados.",
+      "madeWith": "Feito com cuidado para equipes de produto."
+    },
+    "mobileMenu": {
+      "open": "Abrir menu",
+      "close": "Fechar menu"
+    }
+  },
+  "auth": {
+    "title": "Entrar no PRD AI",
+    "subtitle": "Comece a criar PRDs profissionais em minutos.",
+    "google": "Continuar com Google",
+    "facebook": "Continuar com Facebook",
+    "guest": "Continuar como convidado",
+    "guestDisabled": "Convidado desativado",
+    "orContinueWith": "ou continue com",
+    "agreement": "Ao continuar, você concorda com nossos <terms>Termos</terms> e <privacy>Política de Privacidade</privacy>.",
+    "terms": "Termos",
+    "privacy": "Política de Privacidade",
+    "backHome": "Voltar ao início",
+    "guestTooltip": "O modo convidado estará disponível em breve.",
+    "demoNote": "Demo — nenhuma autenticação real é realizada.",
+    "welcome": "Bem-vindo de volta",
+    "logoAlt": "Logo do PRD AI"
+  },
+  "dashboard": {
+    "greetingMorning": "Bom dia",
+    "greetingAfternoon": "Boa tarde",
+    "greetingEvening": "Boa noite",
+    "welcomeBack": "Bem-vindo de volta, {name}.",
+    "subtitle": "Aqui está um resumo da sua atividade de PRDs hoje.",
+    "stats": {
+      "totalPrd": "Total de PRDs",
+      "thisMonth": "Este mês",
+      "drafts": "Rascunhos ativos",
+      "words": "Total de palavras"
+    },
+    "quickActions": {
+      "title": "Ações rápidas",
+      "newPrd": "Iniciar um novo PRD",
+      "newPrdDesc": "Entrevista com IA para um novo PRD",
+      "browseHistory": "Explorar histórico",
+      "browseHistoryDesc": "Veja os PRDs que você criou",
+      "openTemplates": "Abrir modelos",
+      "openTemplatesDesc": "Comece a partir de um modelo pronto",
+      "openSettings": "Abrir configurações",
+      "openSettingsDesc": "Gerenciar preferências da conta"
+    },
+    "recentProjects": {
+      "title": "Projetos recentes",
+      "viewAll": "Ver todos",
+      "empty": "Nenhum PRD ainda",
+      "emptyDesc": "Inicie sua primeira conversa para criar um PRD.",
+      "cta": "Crie seu primeiro PRD"
+    },
+    "card": {
+      "open": "Abrir",
+      "continue": "Continuar",
+      "updated": "Atualizado",
+      "draft": "Rascunho",
+      "ready": "Pronto",
+      "generating": "Gerando"
+    },
+    "interviewProgress": {
+      "label": "Progresso da entrevista",
+      "step": "Passo {current} de {total}"
+    },
+    "gettingStarted": {
+      "title": "Comece por aqui",
+      "subtitle": "Três passos para criar seu primeiro PRD."
+    }
+  },
+  "chat": {
+    "header": {
+      "newChat": "Nova conversa",
+      "untitled": "PRD sem título",
+      "export": "Exportar",
+      "copy": "Copiar",
+      "regenerate": "Regenerar",
+      "back": "Voltar",
+      "project": "Projeto"
+    },
+    "empty": {
+      "title": "Inicie sua conversa de PRD",
+      "description": "Conte sobre sua ideia de produto e a IA vai guiá-lo por uma entrevista estruturada para produzir um PRD profissional.",
+      "subtitle": "Escolha um dos exemplos abaixo ou comece do zero."
+    },
+    "suggested": {
+      "title": "Tente começar com",
+      "items": {
+        "idea": "Tenho uma ideia de app…",
+        "goal": "Ajude-me a definir os objetivos do produto",
+        "users": "Quem são meus usuários-alvo?",
+        "features": "Quais recursos principais devo ter?",
+        "problem": "Quero resolver um problema…"
+      }
+    },
+    "input": {
+      "placeholder": "Escreva sua mensagem…",
+      "send": "Enviar",
+      "generating": "Gerando…",
+      "stop": "Parar",
+      "attachDisabled": "Anexos desativados",
+      "hint": "Pressione Enter para enviar, Shift+Enter para nova linha"
+    },
+    "typing": {
+      "label": "A IA está digitando"
+    },
+    "welcome": {
+      "greeting": "Olá! Sou seu assistente PRD AI.",
+      "intro": "Vou ajudá-lo a criar um Product Requirement Document profissional. Vamos começar com sua ideia — conte-me sobre o produto que deseja construir.",
+      "startButton": "Iniciar a entrevista",
+      "skipButton": "Pular introdução"
+    },
+    "questions": {
+      "idea": {
+        "question": "Qual ideia de produto você quer construir?",
+        "placeholder": "ex. Um app de gestão de tarefas para equipes remotas",
+        "hint": "Descreva de forma geral, não precisa estar perfeito."
+      },
+      "goal": {
+        "question": "Qual é o principal objetivo de negócio deste produto?",
+        "placeholder": "ex. Aumentar a produtividade da equipe em 30%",
+        "hint": "Pense na métrica de sucesso que importa."
+      },
+      "users": {
+        "question": "Quem são os usuários-alvo principais?",
+        "placeholder": "ex. Equipes de produto em empresas de médio porte",
+        "hint": "Inclua papéis e características principais."
+      },
+      "features": {
+        "question": "Quais são os recursos essenciais do MVP?",
+        "placeholder": "ex. Gestão de tarefas, colaboração em tempo real, notificações",
+        "hint": "Foque em 3–5 recursos principais."
+      },
+      "problems": {
+        "question": "Qual é o principal problema que você está resolvendo?",
+        "placeholder": "ex. Coordenar equipes dispersas é difícil e lento",
+        "hint": "Descreva a dor mais tangível."
+      },
+      "additional": {
+        "question": "Algo mais que gostaria de acrescentar?",
+        "placeholder": "Notas adicionais, restrições ou preferências…",
+        "hint": "Opcional — você pode continuar sem preencher."
+      }
+    },
+    "ready": {
+      "title": "Tenho informações suficientes para redigir seu PRD.",
+      "description": "Clique no botão abaixo e vou compor um Product Requirement Document profissional a partir das suas respostas.",
+      "button": "Gerar o PRD agora"
+    },
+    "generating": {
+      "title": "Gerando seu PRD…",
+      "description": "A IA está costurando suas respostas em um documento estruturado.",
+      "steps": {
+        "analyzing": "Analisando respostas",
+        "structuring": "Estruturando o documento",
+        "writing": "Escrevendo o conteúdo",
+        "reviewing": "Revisando o resultado"
+      }
+    },
+    "finished": {
+      "title": "Seu PRD está pronto!",
+      "description": "O documento está disponível no painel à direita. Você pode revisar, copiar ou exportá-lo.",
+      "viewPrd": "Ver PRD",
+      "startNew": "Iniciar um novo PRD"
+    },
+    "questionCard": {
+      "skip": "Pular",
+      "answer": "Responder",
+      "optional": "opcional"
+    },
+    "message": {
+      "you": "Você",
+      "ai": "PRD AI"
+    },
+    "error": {
+      "title": "Falha ao contatar a IA",
+      "description": "Algo deu errado ao processar sua mensagem. Tente novamente.",
+      "retry": "Tentar novamente"
+    },
+    "flow": {
+      "title": "Progresso da entrevista",
+      "welcome": "Bem-vindo",
+      "idea": "Ideia do projeto",
+      "goal": "Objetivo de negócio",
+      "users": "Usuários-alvo",
+      "features": "Recursos principais",
+      "problems": "Problemas",
+      "additional": "Perguntas adicionais",
+      "ready": "Pronto para gerar",
+      "generating": "Gerando PRD",
+      "finished": "Concluído",
+      "step": "Passo {current}/{total}"
+    },
+    "skeleton": "Carregando conversa…"
+  },
+  "prd": {
+    "title": "Product Requirement Document",
+    "version": "Versão",
+    "readingTime": "Tempo de leitura",
+    "wordCount": "Contagem de palavras",
+    "words": "palavras",
+    "min": "min",
+    "toolbar": {
+      "copy": "Copiar",
+      "copied": "Copiado!",
+      "export": "Exportar",
+      "exportDisabled": "Exportação em breve",
+      "share": "Compartilhar",
+      "regenerate": "Regenerar",
+      "maximize": "Expandir",
+      "minimize": "Recolher"
+    },
+    "empty": {
+      "title": "Seu PRD aparecerá aqui",
+      "description": "Conclua a entrevista com a IA e o documento PRD será exibido neste painel.",
+      "hint": "Comece pela conversa à esquerda."
+    },
+    "generating": {
+      "title": "Gerando seu PRD…",
+      "description": "Aguarde, a IA está escrevendo o documento."
+    },
+    "ready": {
+      "badge": "Pronto"
+    },
+    "draftBadge": "Rascunho",
+    "defaultTitle": "PRD sem título"
+  },
+  "history": {
+    "title": "Histórico de PRDs",
+    "subtitle": "Todos os PRDs que você criou e redigiu.",
+    "search": {
+      "placeholder": "Buscar por título ou conteúdo…"
+    },
+    "filter": {
+      "label": "Status",
+      "all": "Todos",
+      "draft": "Rascunho",
+      "ready": "Pronto",
+      "generating": "Gerando"
+    },
+    "sort": {
+      "label": "Ordenar",
+      "recent": "Mais recentes",
+      "oldest": "Mais antigos",
+      "nameAz": "Nome (A–Z)",
+      "nameZa": "Nome (Z–A)"
+    },
+    "card": {
+      "open": "Abrir",
+      "rename": "Renomear",
+      "duplicate": "Duplicar",
+      "delete": "Excluir",
+      "continue": "Continuar",
+      "updated": "Atualizado",
+      "created": "Criado",
+      "draft": "Rascunho",
+      "ready": "Pronto",
+      "generating": "Gerando",
+      "words": "{count} palavras"
+    },
+    "rename": {
+      "title": "Renomear projeto",
+      "label": "Nome do projeto",
+      "placeholder": "Digite um novo nome",
+      "save": "Salvar",
+      "cancel": "Cancelar"
+    },
+    "delete": {
+      "title": "Excluir projeto?",
+      "description": "Esta ação não pode ser desfeita. Este PRD será excluído permanentemente.",
+      "confirm": "Excluir permanentemente",
+      "cancel": "Cancelar"
+    },
+    "empty": {
+      "title": "Nenhum PRD ainda",
+      "description": "Os PRDs que você criar serão salvos aqui. Inicie sua primeira conversa para criar um PRD.",
+      "cta": "Crie seu primeiro PRD"
+    },
+    "pagination": {
+      "prev": "Anterior",
+      "next": "Próximo",
+      "page": "Página {page} de {total}",
+      "showing": "Mostrando {from}–{to} de {total} projetos"
+    },
+    "loading": "Carregando histórico…",
+    "duplicated": "Projeto duplicado",
+    "renamed": "Projeto renomeado",
+    "deleted": "Projeto excluído"
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Gerencie sua conta e preferências do aplicativo.",
+    "tabs": {
+      "profile": "Perfil",
+      "appearance": "Aparência",
+      "language": "Idioma",
+      "aiModel": "Modelo de IA",
+      "notifications": "Notificações",
+      "billing": "Cobrança",
+      "dangerZone": "Zona de perigo",
+      "about": "Sobre"
+    },
+    "profile": {
+      "title": "Perfil",
+      "description": "Atualize suas informações de perfil exibidas no app.",
+      "name": "Nome de exibição",
+      "namePlaceholder": "Seu nome",
+      "email": "Email",
+      "emailPlaceholder": "voce@exemplo.com",
+      "avatar": "Avatar",
+      "changeAvatar": "Alterar avatar",
+      "removeAvatar": "Remover avatar",
+      "save": "Salvar alterações",
+      "saved": "Perfil salvo"
+    },
+    "appearance": {
+      "title": "Aparência",
+      "description": "Personalize a aparência do aplicativo.",
+      "theme": "Tema",
+      "themeDescription": "Escolha o modo claro, escuro ou do sistema.",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "themeSystem": "Sistema",
+      "accent": "Cor de destaque",
+      "accentDescription": "Cor de destaque usada em botões e realces.",
+      "density": "Densidade",
+      "densityDescription": "Ajuste a densidade da interface.",
+      "densityComfortable": "Confortável",
+      "densityCompact": "Compacto"
+    },
+    "language": {
+      "title": "Idioma",
+      "description": "Escolha o idioma da interface que deseja usar.",
+      "select": "Idioma da interface",
+      "note": "As alterações se aplicam instantaneamente em todo o app."
+    },
+    "aiModel": {
+      "title": "Modelo de IA",
+      "description": "As configurações do modelo de IA estarão disponíveis após a conexão do backend.",
+      "model": "Modelo",
+      "selectModel": "Selecionar um modelo",
+      "temperature": "Temperatura de criatividade",
+      "comingSoon": "Em breve",
+      "note": "A configuração do modelo de IA requer conexão com o backend."
+    },
+    "notifications": {
+      "title": "Notificações",
+      "description": "Escolha como deseja ser notificado.",
+      "email": "Notificações por email",
+      "emailDescription": "Receba atualizações por email.",
+      "push": "Notificações push",
+      "pushDescription": "Receba notificações diretamente no dispositivo.",
+      "productUpdates": "Atualizações do produto",
+      "productUpdatesDescription": "Novidades sobre recursos e lançamentos.",
+      "weeklyDigest": "Resumo semanal",
+      "weeklyDigestDescription": "Um resumo semanal da sua atividade de PRDs.",
+      "securityAlerts": "Alertas de segurança",
+      "securityAlertsDescription": "Avisos sobre atividades suspeitas.",
+      "save": "Salvar preferências"
+    },
+    "billing": {
+      "title": "Cobrança",
+      "description": "Gerencie seu plano e métodos de pagamento.",
+      "currentPlan": "Plano atual",
+      "planFree": "Grátis",
+      "planPro": "Pro",
+      "planTeam": "Equipe",
+      "upgrade": "Fazer upgrade",
+      "manage": "Gerenciar cobrança",
+      "comingSoon": "Sistema de cobrança em breve",
+      "note": "A integração de pagamentos estará disponível após o lançamento."
+    },
+    "dangerZone": {
+      "title": "Zona de perigo",
+      "description": "As ações a seguir são permanentes e não podem ser desfeitas.",
+      "deleteAccount": "Excluir conta",
+      "deleteAccountDesc": "Excluir sua conta remove permanentemente todos os seus PRDs e dados.",
+      "confirm": "Excluir minha conta",
+      "cancel": "Cancelar",
+      "confirmTitle": "Tem certeza?",
+      "confirmDescription": "Esta ação não pode ser desfeita. Todos os seus dados serão perdidos."
+    },
+    "about": {
+      "title": "Sobre",
+      "description": "Informações sobre o aplicativo PRD AI.",
+      "version": "Versão",
+      "build": "Build",
+      "license": "Licença",
+      "terms": "Termos",
+      "privacy": "Política de Privacidade",
+      "docs": "Documentação",
+      "madeWith": "Feito para equipes de produto modernas."
+    },
+    "saved": "Alterações salvas"
+  },
+  "notifications": {
+    "title": "Notificações",
+    "empty": "Sem novas notificações",
+    "markAllRead": "Marcar todas como lidas",
+    "viewAll": "Ver todas",
+    "items": {
+      "welcome": "Bem-vindo ao PRD AI!",
+      "welcomeDesc": "Inicie seu primeiro PRD hoje.",
+      "feature": "Novo recurso: Entrevista com IA",
+      "featureDesc": "Experimente nosso modo de entrevista estruturada.",
+      "tip": "Dica: use palavras-chave",
+      "tipDesc": "Descreva sua ideia de forma breve e clara para os melhores resultados."
+    }
+  }
+}

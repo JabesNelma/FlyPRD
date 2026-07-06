@@ -1,0 +1,736 @@
+{
+  "common": {
+    "appName": "PRD AI",
+    "tagline": "Gerador PRD ho AI",
+    "loading": "Hein hela…",
+    "saving": "Salva hela…",
+    "save": "Salva",
+    "cancel": "Kansela",
+    "delete": "Haparas",
+    "rename": "Troka naran",
+    "duplicate": "Kopia",
+    "search": "Buka",
+    "filter": "Sele",
+    "sort": "Ordena",
+    "close": "Taka",
+    "back": "Fila",
+    "next": "Oin mai",
+    "previous": "Oin uma",
+    "submit": "Haruka",
+    "confirm": "Konfirma",
+    "retry": "Tenta fali",
+    "refresh": "Atualiza",
+    "clear": "Hamos",
+    "copy": "Kopia",
+    "copied": "Kopia ona",
+    "export": "Esporta",
+    "share": "Fahe",
+    "edit": "Edita",
+    "view": "Haree",
+    "open": "Loke",
+    "actions": "Aksaun",
+    "more": "Seluk",
+    "yes": "Sin",
+    "no": "La",
+    "all": "Hotu",
+    "saveChanges": "Salva mudansa",
+    "saved": "Salva ona",
+    "error": "Sala aconte",
+    "success": "Sucessu",
+    "comingSoon": "Tui mai",
+    "beta": "Beta",
+    "new": "Foun",
+    "pro": "Pro",
+    "searchPlaceholder": "Buka…",
+    "minutesShort": "min",
+    "wordsShort": "lia",
+    "optional": "Opsionál",
+    "required": "Presiza",
+    "selected": "Hili ona",
+    "noResults": "La iha rezultadu",
+    "menu": "Menu"
+  },
+  "theme": {
+    "toggle": "Troka tema",
+    "light": "Klaru",
+    "dark": "Eskuru",
+    "system": "Sistema"
+  },
+  "language": {
+    "label": "Lian",
+    "select": "Hili lian",
+    "name": {
+      "id": "Bahasa Indonesia",
+      "en": "English",
+      "pt": "Português",
+      "tet": "Tetun"
+    }
+  },
+  "nav": {
+    "newPrd": "PRD Foun",
+    "history": "Istória",
+    "templates": "Modelu",
+    "settings": "Eskolha",
+    "profile": "Perfil",
+    "dashboard": "Painel",
+    "chat": "Koversa",
+    "logout": "Sai",
+    "backToHome": "Fila ba inisiu",
+    "comingSoon": "Tui mai",
+    "search": "Buka projetu, PRD…",
+    "notifications": "Notifikasaun",
+    "theme": "Tema",
+    "language": "Lian",
+    "upgradePlan": "Sube planu",
+    "account": "Konta",
+    "mainNav": "Navegasaun prinsipál",
+    "userMenu": "Menu uza-na'in"
+  },
+  "landing": {
+    "nav": {
+      "features": "Rekursu",
+      "howItWorks": "Oinsá bele serve",
+      "benefits": "Benefisiu",
+      "pricing": "Preçu",
+      "faq": "FAQ",
+      "testimonials": "Testemunha",
+      "signIn": "Tama",
+      "getStarted": "Hahu'u gratis"
+    },
+    "hero": {
+      "badge": "Ho AI",
+      "title": "Muda idea ba",
+      "titleHighlight": "PRD profesionál",
+      "subtitle": "PRD AI mak asistente Product Manager ho AI. Hatete ita-nia idea, hateho balu pergunta, hetan Product Requirement Document prontu iha minutu balu.",
+      "ctaPrimary": "Hahu'u PRD",
+      "ctaSecondary": "Haree oinsá serve",
+      "note": "La presiza kartão kredito • Gratis hahu'u",
+      "stat1Value": "10×",
+      "stat1Label": "akselerado",
+      "stat2Value": "4.9/5",
+      "stat2Label": "satisfasaun uza-na'in",
+      "stat3Value": "12k+",
+      "stat3Label": "PRD kria ona"
+    },
+    "logos": {
+      "label": "Konfia husi ekipa produtu iha empresa balu"
+    },
+    "features": {
+      "sectionLabel": "Rekursu",
+      "sectionTitle": "Buat hotu ita presiza atu kria PRD di'ak",
+      "sectionSubtitle": "Sai ba Product Manager, fundador no ekipa produtu ne'ebé hakarak hatete requisitu ho lanches no estruturadu.",
+      "items": {
+        "interview": {
+          "title": "Entrevista AI",
+          "description": "AI servisu hanesan PM sénior, entrevista ita pasu husi pasu atu hetan nesesidade produtu."
+        },
+        "generate": {
+          "title": "Jerasaun PRD",
+          "description": "Kria dokumentu PRD kompleto ho padrão industriál husi ita-nia koversa de'it."
+        },
+        "structured": {
+          "title": "Estrutura padrão",
+          "description": "PRD ida-idak tuir modelu profesionál: objetivu, uza-na'in, rekursu, no metrika sucesu."
+        },
+        "fast": {
+          "title": "Lanches no eficienti",
+          "description": "Husi idea mamuk too dokumentu prontu iha minutu balu, la'ós loron barak."
+        },
+        "export": {
+          "title": "Esporta no fahe",
+          "description": "Kopia, esporta no fahe ita-nia PRD ba ekipa ho markdown mo'os."
+        },
+        "multilingual": {
+          "title": "Lian barak",
+          "description": "Interfae disposivel iha Bahasa Indonesia, English, Português no Tetun."
+        }
+      }
+    },
+    "howItWorks": {
+      "sectionLabel": "Oinsá serve",
+      "sectionTitle": "Husi idea ba PRD iha pasu 4",
+      "sectionSubtitle": "Prosesu simples ne'ebé hanesan oinsá PM sénior halo requisitu produtu.",
+      "steps": {
+        "start": {
+          "step": "Pasu 1",
+          "title": "Hahu'u koversa",
+          "description": "Loke PRD AI no hahu'u ko'alia. Hatete ita-nia idea produtu ho livre."
+        },
+        "answer": {
+          "step": "Pasu 2",
+          "title": "Hateho pergunta",
+          "description": "AI husu pergunta estruturadu kona-ba objetivu, uza-na'in no rekursu prinsipál."
+        },
+        "generate": {
+          "step": "Pasu 3",
+          "title": "AI halo PRD",
+          "description": "AI organiza ita-nia resposta sai dokumentu PRD mo'os no estruturadu."
+        },
+        "review": {
+          "step": "Pasu 4",
+          "title": "Haree no fahe",
+          "description": "Lee PRD iha vista-split, depos kopia ka esporta ba ita-nia ekipa."
+        }
+      }
+    },
+    "benefits": {
+      "sectionLabel": "Benefisiu",
+      "sectionTitle": "Tansa ekipa hili PRD AI",
+      "sectionSubtitle": "Economiza tempu, hanesan ansa no alinha ekipa tomak ho requisitu klaru.",
+      "items": {
+        "saveTime": {
+          "title": "Ekonomiza tempu",
+          "description": "La presiza loron barak hakerek PRD husi mamuk. Halo hotu iha ida sesaun koversa de'it."
+        },
+        "quality": {
+          "title": "Kualidade konsistente",
+          "description": "PRD ida-idak tuir padrão profesionál tanba kualidade siempre konsistente."
+        },
+        "alignment": {
+          "title": "Alinha ekipa",
+          "description": "Requisitu klaru ajuda ekipa tomak komprende objetivu produtu ho maneira ida."
+        },
+        "clarity": {
+          "title": "Requisitu klaru",
+          "description": "Pergunta estruturadu halo ita hanoin kona-ba aspetu importante ne'ebé bele haluha."
+        },
+        "decisions": {
+          "title": "Desizaun di'ak liu",
+          "description": "Dokumentasaun di'ak sai baze ba desizaun produtu ne'ebé to'os liu."
+        },
+        "onboard": {
+          "title": "Onboarding lanches",
+          "description": "Ekipa foun komprende kontest produtu ho lanches liu uza PRD ne'ebe mo'os."
+        }
+      }
+    },
+    "faq": {
+      "sectionLabel": "FAQ",
+      "sectionTitle": "Pergunta ne'ebé la bele hetan",
+      "sectionSubtitle": "Buat hotu ita presiza hatene kona-ba PRD AI.",
+      "items": {
+        "q1": {
+          "question": "Saida PRD AI?",
+          "answer": "PRD AI mak asistente ho AI ne'ebé ajuda ita kria Product Requirement Document profesionál liu husi koversa estruturadu."
+        },
+        "q2": {
+          "question": "Oinsá serve?",
+          "answer": "Ita hahu'u koversa, AI entrevista ita kona-ba idea produtu, depos organiza resposta sai PRD estruturadu."
+        },
+        "q3": {
+          "question": "Ita presiza esperiénsia PM?",
+          "answer": "La. AI orien ita liu husi pergunta importante sira ne'ebé hetan bele halo PRD ho kualidade di'ak."
+        },
+        "q4": {
+          "question": "Lian saida mak suporta?",
+          "answer": "Interfae atual suporta Bahasa Indonesia, English, Português no Tetun."
+        },
+        "q5": {
+          "question": "Ita-nia dados seguru ka lae?",
+          "answer": "Seguransa dados mak ita-nia prioridade. Implementasaun backend atu hadeia armazenamentu no privasidade tuir padrão."
+        },
+        "q6": {
+          "question": "Bele esporta PRD ka lae?",
+          "answer": "Sin. Ita bele kopia PRD hanesan markdown ka esporta atu fahe ba ekipa."
+        }
+      }
+    },
+    "testimonials": {
+      "sectionLabel": "Testemunha",
+      "sectionTitle": "Hahalok ho ekipa produtu",
+      "sectionSubtitle": "Istória loos sei hatama iha ne'e depois lansa.",
+      "comingSoon": "Testemunha sei tui mai."
+    },
+    "pricing": {
+      "sectionLabel": "Preçu",
+      "sectionTitle": "Preçu simples no transparente",
+      "sectionSubtitle": "Hili planu ne'ebé at ita-nia ekipa presiza.",
+      "monthly": "Fulan",
+      "yearly": "Tinan",
+      "saveBadge": "Ekonomiza 20%",
+      "comingSoonBadge": "Tui mai",
+      "tiers": {
+        "free": {
+          "name": "Gratis",
+          "price": "$0",
+          "period": "/fulan",
+          "description": "Atu hahu'u esplora PRD AI.",
+          "cta": "Hahu'u gratis",
+          "features": {
+            "f1": "PRD 3 kada fulan",
+            "f2": "Koversa AI la limita",
+            "f3": "Esporta markdown",
+            "f4": "Suporte komunidade"
+          }
+        },
+        "pro": {
+          "name": "Pro",
+          "price": "$9",
+          "period": "/fulan",
+          "description": "Atu PM no fundador indivídual.",
+          "cta": "Hili Pro",
+          "features": {
+            "f1": "PRD la limita",
+            "f2": "Istória no versaun kompleto",
+            "f3": "Esporta avansadu",
+            "f4": "Suporte prioridade"
+          }
+        },
+        "team": {
+          "name": "Ekipa",
+          "price": "$25",
+          "period": "/fulan",
+          "description": "Atu ekipa produtu ne'ebé cresente.",
+          "cta": "Kontaktu ita",
+          "features": {
+            "f1": "Rekursu Pro hotu",
+            "f2": "Kolaborasaun ekipa",
+            "f3": "Modelu kustom",
+            "f4": "Manejador konta espesífiku"
+          }
+        }
+      }
+    },
+    "cta": {
+      "title": "Prontu atu kria PRD uluk?",
+      "subtitle": "Partisipa ho ribu PM ne'ebé ekonomiza tempu ho PRD AI. Hahu'u gratis, la presiza kartão kredito.",
+      "button": "Hahu'u agora",
+      "secondary": "Hili liu tan"
+    },
+    "footer": {
+      "description": "Gerador Product Requirement Document ho AI ba PM, fundador no ekipa produtu moderno.",
+      "product": "Produtu",
+      "resources": "Rekursu",
+      "company": "Empresa",
+      "legal": "Legal",
+      "productItems": {
+        "features": "Rekursu",
+        "pricing": "Preçu",
+        "newPrd": "PRD Foun"
+      },
+      "resourcesItems": {
+        "docs": "Dokumentasaun",
+        "blog": "Blog",
+        "templates": "Modelu"
+      },
+      "companyItems": {
+        "about": "Kona-ba",
+        "careers": "Karreira",
+        "contact": "Kontaktu"
+      },
+      "legalItems": {
+        "privacy": "Polítika Privasidade",
+        "terms": "Termo no Kondisaun"
+      },
+      "copyright": "© {year} PRD AI. Direitu hotu-hotu.",
+      "madeWith": "Halo ho amor ba ekipa produtu."
+    },
+    "mobileMenu": {
+      "open": "Loke menu",
+      "close": "Taka menu"
+    }
+  },
+  "auth": {
+    "title": "Tama iha PRD AI",
+    "subtitle": "Hahu'u kria PRD profesionál iha minutu balu.",
+    "google": "Kontinua ho Google",
+    "facebook": "Kontinua ho Facebook",
+    "guest": "Kontinua hanesan konvidadu",
+    "guestDisabled": "Konvidadu deskativadu",
+    "orContinueWith": "ka kontinua ho",
+    "agreement": "Hodi kontinua, ita konkorda ho <terms>Termo</terms> no <privacy>Polítika Privasidade</privacy>.",
+    "terms": "Termo",
+    "privacy": "Polítika Privasidade",
+    "backHome": "Fila ba inisiu",
+    "guestTooltip": "Modu konvidadu sei disponivel tui mai.",
+    "demoNote": "Demo — la iha autentikasaun loos.",
+    "welcome": "Bondia, welcome back",
+    "logoAlt": "Logo PRD AI"
+  },
+  "dashboard": {
+    "greetingMorning": "Bondia",
+    "greetingAfternoon": "Botarde",
+    "greetingEvening": "Boote",
+    "welcomeBack": "Welcome back, {name}.",
+    "subtitle": "Ne'e rezumu atividade PRD ohin loron.",
+    "stats": {
+      "totalPrd": "PRD Total",
+      "thisMonth": "Fulan ne'e",
+      "drafts": "Draf ativu",
+      "words": "Lia total"
+    },
+    "quickActions": {
+      "title": "Aksaun lanches",
+      "newPrd": "Hahu'u PRD foun",
+      "newPrdDesc": "Entrevista AI ba PRD foun",
+      "browseHistory": "Buka istória",
+      "browseHistoryDesc": "Haree PRD ne'ebé kria ona",
+      "openTemplates": "Loke modelu",
+      "openTemplatesDesc": "Hahu'u husi modelu prontu",
+      "openSettings": "Loke eskolha",
+      "openSettingsDesc": "Maneja preferénsia konta"
+    },
+    "recentProjects": {
+      "title": "Projetu foufoun",
+      "viewAll": "Haree hotu",
+      "empty": "Seidauk iha PRD",
+      "emptyDesc": "Hahu'u koversa uluk atu kria PRD.",
+      "cta": "Kria PRD uluk"
+    },
+    "card": {
+      "open": "Loke",
+      "continue": "Kontinua",
+      "updated": "Atualiza",
+      "draft": "Draf",
+      "ready": "Prontu",
+      "generating": "Halo hela"
+    },
+    "interviewProgress": {
+      "label": "Progresu entrevista",
+      "step": "Pasu {current} husi {total}"
+    },
+    "gettingStarted": {
+      "title": "Hahu'u husi ne'e",
+      "subtitle": "Pasu tolu atu kria PRD uluk."
+    }
+  },
+  "chat": {
+    "header": {
+      "newChat": "Koversa foun",
+      "untitled": "PRD la iha naran",
+      "export": "Esporta",
+      "copy": "Kopia",
+      "regenerate": "Halo fali",
+      "back": "Fila",
+      "project": "Projetu"
+    },
+    "empty": {
+      "title": "Hahu'u koversa PRD",
+      "description": "Hatete ita-nia idea produtu no AI sei orien ita liu husi entrevista estruturadu atu kria PRD profesionál.",
+      "subtitle": "Hili ida husi ezemplu sira iha kraik ka hahu'u husi mamuk."
+    },
+    "suggested": {
+      "title": "Tente hahu'u ho",
+      "items": {
+        "idea": "Ha'u iha idea aplikasaun…",
+        "goal": "Ajuda ha'u hatete objetivu produtu",
+        "users": "Seda mak ha'u-nia uza-na'in alvu?",
+        "features": "Rekursu prinsipál saida mak presiza?",
+        "problem": "Ha'u hakarak rezolve problema…"
+      }
+    },
+    "input": {
+      "placeholder": "Hakerek ita-nia mensajen…",
+      "send": "Haruka",
+      "generating": "Halo hela…",
+      "stop": "Para",
+      "attachDisabled": "Aneksu deskativadu",
+      "hint": "Klik Enter atu haruka, Shift+Enter ba linha foun"
+    },
+    "typing": {
+      "label": "AI hakerek hela"
+    },
+    "welcome": {
+      "greeting": "Olá! Ha'u mak ita-nia asistente PRD AI.",
+      "intro": "Ha'u sei ajuda ita kria Product Requirement Document profesionál. Bá hahu'u ho ita-nia idea — hatete produtu saida mak ita hakarak halo.",
+      "startButton": "Hahu'u entrevista",
+      "skipButton": "Luba introdução"
+    },
+    "questions": {
+      "idea": {
+        "question": "Idea produtu saida mak ita hakarak halo?",
+        "placeholder": "ez. Aplikasaun jestaun tarefa ba ekipa remotu",
+        "hint": "Hatete naruk uitoan, la presiza perfetu."
+      },
+      "goal": {
+        "question": "Saida mak objetivu biznis prinsipál husi produtu ne'e?",
+        "placeholder": "ez. Hanesan produtividade ekipa 30%",
+        "hint": "Hanoin kona-ba metrika sucesu importante."
+      },
+      "users": {
+        "question": "Seda mak uza-na'in alvu prinsipál?",
+        "placeholder": "ez. Ekipa produtu iha empresa médiu",
+        "hint": "Hatan papel no karakterístika prinsipál."
+      },
+      "features": {
+        "question": "Saida mak rekursu prinsipál ba MVP?",
+        "placeholder": "ez. Jestaun tarefa, kolaborasaun real-time, notifikasaun",
+        "hint": "Foka ba rekursu prinsipál 3–5."
+      },
+      "problems": {
+        "question": "Problema prinsipál saida mak ita rezolve?",
+        "placeholder": "ez. Koordenasaun ekipa espalha difísil no lantan",
+        "hint": "Hatete problema ne'ebé hottest."
+      },
+      "additional": {
+        "question": "Iha buat seluk ita hakarak hatete?",
+        "placeholder": "Nota seluk, limitaun ka preferénsia…",
+        "hint": "Opsionál — ita bele kontinua la hakerek."
+      }
+    },
+    "ready": {
+      "title": "Ha'u iha informasaun to'ok atu halo ita-nia PRD.",
+      "description": "Klik botan iha kraik no ha'u sei halo Product Requirement Document profesionál husi ita-nia resposta.",
+      "button": "Halo PRD agora"
+    },
+    "generating": {
+      "title": "Halo ita-nia PRD hela…",
+      "description": "AI organiza ita-nia resposta sai dokumentu estruturadu.",
+      "steps": {
+        "analyzing": "Analiza resposta",
+        "structuring": "Estrutura dokumentu",
+        "writing": "Hakerek konteudu",
+        "reviewing": "Revisa rezultadu"
+      }
+    },
+    "finished": {
+      "title": "Ita-nia PRD prontu ona!",
+      "description": "Dokumentu disposivel iha painel liman loos. Ita bele haree, kopia ka esporta.",
+      "viewPrd": "Haree PRD",
+      "startNew": "Hahu'u PRD foun"
+    },
+    "questionCard": {
+      "skip": "Luba",
+      "answer": "Responde",
+      "optional": "opsionál"
+    },
+    "message": {
+      "you": "Ita",
+      "ai": "PRD AI"
+    },
+    "error": {
+      "title": "La bele konekta ho AI",
+      "description": "Sala aconte durante prosesa ita-nia mensajen. Favór tenta fali.",
+      "retry": "Tenta fali"
+    },
+    "flow": {
+      "title": "Progresu entrevista",
+      "welcome": "Bondia",
+      "idea": "Idea projetu",
+      "goal": "Objetivu biznis",
+      "users": "Uza-na'in alvu",
+      "features": "Rekursu prinsipál",
+      "problems": "Problema",
+      "additional": "Pergunta seluk",
+      "ready": "Prontu halo",
+      "generating": "Halo PRD hela",
+      "finished": "Hotu",
+      "step": "Pasu {current}/{total}"
+    },
+    "skeleton": "Hein koversa hela…"
+  },
+  "prd": {
+    "title": "Product Requirement Document",
+    "version": "Versaun",
+    "readingTime": "Tempu lee",
+    "wordCount": "Hakaherek lia",
+    "words": "lia",
+    "min": "min",
+    "toolbar": {
+      "copy": "Kopia",
+      "copied": "Kopia ona!",
+      "export": "Esporta",
+      "exportDisabled": "Esporta tui mai",
+      "share": "Fahe",
+      "regenerate": "Halo fali",
+      "maximize": "Hahan",
+      "minimize": "Badak"
+    },
+    "empty": {
+      "title": "PRD sei taka iha ne'e",
+      "description": "Hotu entrevista ho AI no dokumentu PRD sei hatudu iha painel ne'e.",
+      "hint": "Hahu'u husi koversa iha liman karuk."
+    },
+    "generating": {
+      "title": "Halo ita-nia PRD hela…",
+      "description": "Favór hein, AI hakerek dokumentu hela."
+    },
+    "ready": {
+      "badge": "Prontu"
+    },
+    "draftBadge": "Draf",
+    "defaultTitle": "PRD la iha naran"
+  },
+  "history": {
+    "title": "Istória PRD",
+    "subtitle": "PRD hotu ne'ebé ita kria no halo ona.",
+    "search": {
+      "placeholder": "Buka husi naran ka konteudu…"
+    },
+    "filter": {
+      "label": "Status",
+      "all": "Hotu",
+      "draft": "Draf",
+      "ready": "Prontu",
+      "generating": "Halo hela"
+    },
+    "sort": {
+      "label": "Ordena",
+      "recent": "Foufoun",
+      "oldest": "Aantigu",
+      "nameAz": "Naran (A–Z)",
+      "nameZa": "Naran (Z–A)"
+    },
+    "card": {
+      "open": "Loke",
+      "rename": "Troka naran",
+      "duplicate": "Kopia",
+      "delete": "Haparas",
+      "continue": "Kontinua",
+      "updated": "Atualiza",
+      "created": "Kria",
+      "draft": "Draf",
+      "ready": "Prontu",
+      "generating": "Halo hela",
+      "words": "{count} lia"
+    },
+    "rename": {
+      "title": "Troka naran projetu",
+      "label": "Naran projetu",
+      "placeholder": "Hatama naran foun",
+      "save": "Salva",
+      "cancel": "Kansela"
+    },
+    "delete": {
+      "title": "Haparas projetu?",
+      "description": "Aksaun ne'e la bele kansela. PRD ne'e sei haparas permanente.",
+      "confirm": "Haparas permanente",
+      "cancel": "Kansela"
+    },
+    "empty": {
+      "title": "Seidauk iha PRD",
+      "description": "PRD ne'ebé ita kria sei salva iha ne'e. Hahu'u koversa uluk atu kria PRD.",
+      "cta": "Kria PRD uluk"
+    },
+    "pagination": {
+      "prev": "Oin uma",
+      "next": "Oin mai",
+      "page": "Pájina {page} husi {total}",
+      "showing": "Hatudu {from}–{to} husi {total} projetu"
+    },
+    "loading": "Hein istória hela…",
+    "duplicated": "Projetu kopia ona",
+    "renamed": "Naran projetu atualiza ona",
+    "deleted": "Projetu haparas ona"
+  },
+  "settings": {
+    "title": "Eskolha",
+    "subtitle": "Maneja ita-nia konta no preferénsia aplikasaun.",
+    "tabs": {
+      "profile": "Perfil",
+      "appearance": "Aparénsia",
+      "language": "Lian",
+      "aiModel": "Modelu AI",
+      "notifications": "Notifikasaun",
+      "billing": "Pagamentu",
+      "dangerZone": "Zona perigu",
+      "about": "Kona-ba"
+    },
+    "profile": {
+      "title": "Perfil",
+      "description": "Atualiza ita-nia informasaun perfil ne'ebé hatudu iha aplikasaun tomak.",
+      "name": "Naran hatudu",
+      "namePlaceholder": "Ita-nia naran",
+      "email": "Email",
+      "emailPlaceholder": "ita@ezemplu.com",
+      "avatar": "Avatar",
+      "changeAvatar": "Troka avatar",
+      "removeAvatar": "Haparas avatar",
+      "save": "Salva mudansa",
+      "saved": "Perfil salva ona"
+    },
+    "appearance": {
+      "title": "Aparénsia",
+      "description": "Kustomiza oinsá aplikasaun haree.",
+      "theme": "Tema",
+      "themeDescription": "Hili modu klaru, eskuru ka sistema.",
+      "themeLight": "Klaru",
+      "themeDark": "Eskuru",
+      "themeSystem": "Sistema",
+      "accent": "Kór destak",
+      "accentDescription": "Kór destak uza ba botan no sorot.",
+      "density": "Densidade",
+      "densityDescription": "Ajusta densidade interfae.",
+      "densityComfortable": "Komfortavel",
+      "densityCompact": "Kompaktu"
+    },
+    "language": {
+      "title": "Lian",
+      "description": "Hili lian interfae ne'ebé ita hakarak uza.",
+      "select": "Lian interfae",
+      "note": "Mudansa aplika direta iha aplikasaun tomak."
+    },
+    "aiModel": {
+      "title": "Modelu AI",
+      "description": "Eskolha modelu AI sei disponivel depois backend konekta ona.",
+      "model": "Modelu",
+      "selectModel": "Hili modelu",
+      "temperature": "Temperatura kreatividade",
+      "comingSoon": "Tui mai",
+      "note": "Konfigurasaun modelu AI presiza koneksaun backend."
+    },
+    "notifications": {
+      "title": "Notifikasaun",
+      "description": "Hili oinsá ita hakarak hetan notifikasaun.",
+      "email": "Notifikasaun email",
+      "emailDescription": "Recebe atualizasaun liu husi email.",
+      "push": "Notifikasaun push",
+      "pushDescription": "Recebe notifikasaun direta iha aparatu.",
+      "productUpdates": "Atualizasaun produtu",
+      "productUpdatesDescription": "Notísia kona-ba rekursu no lansamentu foun.",
+      "weeklyDigest": "Rezumu semanal",
+      "weeklyDigestDescription": "Rezumu atividade PRD kada semana.",
+      "securityAlerts": "Alerta seguransa",
+      "securityAlertsDescription": "Avizu kona-ba atividade suspeitu.",
+      "save": "Salva preferénsia"
+    },
+    "billing": {
+      "title": "Pagamentu",
+      "description": "Maneja ita-nia planu no metodu pagamentu.",
+      "currentPlan": "Planu atual",
+      "planFree": "Gratis",
+      "planPro": "Pro",
+      "planTeam": "Ekipa",
+      "upgrade": "Sube",
+      "manage": "Maneja pagamentu",
+      "comingSoon": "Sistema pagamentu tui mai",
+      "note": "Integrasaun pagamentu sei disponivel depois lansa."
+    },
+    "dangerZone": {
+      "title": "Zona perigu",
+      "description": "Aksaun sira ne'e permanente no la bele kansela.",
+      "deleteAccount": "Haparas konta",
+      "deleteAccountDesc": "Haparas konta sei haparas PRD no dados hotu permanente.",
+      "confirm": "Haparas ha'u-nia konta",
+      "cancel": "Kansela",
+      "confirmTitle": "Ita seguransa ka?",
+      "confirmDescription": "Aksaun ne'e la bele kansela. Dados hotu sei lakon."
+    },
+    "about": {
+      "title": "Kona-ba",
+      "description": "Informasaun kona-ba aplikasaun PRD AI.",
+      "version": "Versaun",
+      "build": "Build",
+      "license": "Lisénsia",
+      "terms": "Termo",
+      "privacy": "Polítika Privasidade",
+      "docs": "Dokumentasaun",
+      "madeWith": "Halo ba ekipa produtu moderno."
+    },
+    "saved": "Mudansa salva ona"
+  },
+  "notifications": {
+    "title": "Notifikasaun",
+    "empty": "La iha notifikasaun foun",
+    "markAllRead": "Sinal hotu ona lee",
+    "viewAll": "Haree hotu",
+    "items": {
+      "welcome": "Bondia tama iha PRD AI!",
+      "welcomeDesc": "Hahu'u kria PRD uluk ohin loron.",
+      "feature": "Rekursu foun: Entrevista AI",
+      "featureDesc": "Tente ita-nia modu entrevista estruturadu.",
+      "tip": "Dika: uza liafuan ko'alia",
+      "tipDesc": "Hatete ita-nia idea badak ma'os klaru ba rezultadu di'ak liu."
+    }
+  }
+}
